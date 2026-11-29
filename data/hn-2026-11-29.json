@@ -1,0 +1,151 @@
+[ {
+  "title" : "Attention Kmart shoppers – music played over the store PA",
+  "description" : "Link: https://www.attentionshoppers.net/ | Score: 287 | Comments: 73 | By: ChrisArchitect",
+  "url" : "https://news.ycombinator.com/item?id=50684400",
+  "answers" : [ ]
+}, {
+  "title" : "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+  "description" : "Link: https://arxiv.org/abs/2609.37693 | Score: 58 | Comments: 14 | By: peter_d_sherman",
+  "url" : "https://news.ycombinator.com/item?id=50685643",
+  "answers" : [ ]
+}, {
+  "title" : "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+  "description" : "Link: https://adamgreenough.net/blog/wordpress-php-versions/ | Score: 110 | Comments: 40 | By: xadz",
+  "url" : "https://news.ycombinator.com/item?id=50683972",
+  "answers" : [ ]
+}, {
+  "title" : "Optimizing Rustc's next trait solver",
+  "description" : "Link: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver | Score: 116 | Comments: 9 | By: g0xA52A2A",
+  "url" : "https://news.ycombinator.com/item?id=50641990",
+  "answers" : [ ]
+}, {
+  "title" : "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+  "description" : "Link: https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source | Score: 37 | Comments: 15 | By: speckx",
+  "url" : "https://news.ycombinator.com/item?id=50629853",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: I made a tiny live replica of SFO",
+  "description" : "Link: https://tinysfo.com/ | Score: 467 | Comments: 137 | By: eiiot",
+  "url" : "https://news.ycombinator.com/item?id=50681616",
+  "answers" : [ "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!" ]
+}, {
+  "title" : "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+  "description" : "Link: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf | Score: 50 | Comments: 13 | By: xenophonf",
+  "url" : "https://news.ycombinator.com/item?id=50685334",
+  "answers" : [ ]
+}, {
+  "title" : "PocketBase has moved off GitHub",
+  "description" : "Link: https://github.com/pocketbase/pocketbase/issues/7872 | Score: 314 | Comments: 140 | By: p2detar",
+  "url" : "https://news.ycombinator.com/item?id=50682659",
+  "answers" : [ ]
+}, {
+  "title" : "Gmail \"Send as\" ends January 2027",
+  "description" : "Link: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing | Score: 428 | Comments: 233 | By: tombakerbuilds",
+  "url" : "https://news.ycombinator.com/item?id=50681509",
+  "answers" : [ ]
+}, {
+  "title" : "Guitar Hero, but for Hand Bells",
+  "description" : "Link: https://dingdonghero.com | Score: 35 | Comments: 5 | By: devbytes",
+  "url" : "https://news.ycombinator.com/item?id=50646798",
+  "answers" : [ ]
+}, {
+  "title" : "The importance of understanding what the fuck is going on",
+  "description" : "Link: https://blog.jsbarretto.com/post/understanding | Score: 382 | Comments: 254 | By: notfried",
+  "url" : "https://news.ycombinator.com/item?id=50682381",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+  "description" : "Link: https://github.com/petabyt/clanker-rkqemu | Score: 29 | Comments: 8 | By: petabyt",
+  "url" : "https://news.ycombinator.com/item?id=50685105",
+  "answers" : [ ]
+}, {
+  "title" : "The Rise of Low Precision Floating Point",
+  "description" : "Link: https://arxiv.org/abs/2611.00301 | Score: 38 | Comments: 5 | By: matt_d",
+  "url" : "https://news.ycombinator.com/item?id=50636799",
+  "answers" : [ ]
+}, {
+  "title" : "Silently degrading the model's capabilities is sabotage",
+  "description" : "Link: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 | Score: 834 | Comments: 339 | By: tosh",
+  "url" : "https://news.ycombinator.com/item?id=50678901",
+  "answers" : [ ]
+}, {
+  "title" : "Computer Disease (2020)",
+  "description" : "Link: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ | Score: 238 | Comments: 93 | By: jvanderbot",
+  "url" : "https://news.ycombinator.com/item?id=50679708",
+  "answers" : [ ]
+}, {
+  "title" : "Audible removes download option for purchased audiobooks",
+  "description" : "Link: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks | Score: 1326 | Comments: 491 | By: DeepLogin",
+  "url" : "https://news.ycombinator.com/item?id=50676723",
+  "answers" : [ ]
+}, {
+  "title" : "Hacker Laws",
+  "description" : "Link: https://github.com/dwmkerr/hacker-laws | Score: 44 | Comments: 7 | By: Olshansky",
+  "url" : "https://news.ycombinator.com/item?id=50684792",
+  "answers" : [ ]
+}, {
+  "title" : "People who refuse to let their gadgets die",
+  "description" : "Link: https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/ | Score: 70 | Comments: 64 | By: FinnLobsien",
+  "url" : "https://news.ycombinator.com/item?id=50656350",
+  "answers" : [ ]
+}, {
+  "title" : "Decoding the Sound of Golf Club Tags",
+  "description" : "Link: https://ossgolf.com/posts/osstaglab/ | Score: 3 | Comments: 0 | By: hdz",
+  "url" : "https://news.ycombinator.com/item?id=50645860",
+  "answers" : [ ]
+}, {
+  "title" : "Lua as a Query Language",
+  "description" : "Link: https://remy.wang/blog/lua-ql.html | Score: 73 | Comments: 17 | By: remywang",
+  "url" : "https://news.ycombinator.com/item?id=50683565",
+  "answers" : [ ]
+}, {
+  "title" : "Doug Lea's Malloc",
+  "description" : "Link: https://gee.cs.oswego.edu/dl/html/malloc.html | Score: 35 | Comments: 16 | By: grep_it",
+  "url" : "https://news.ycombinator.com/item?id=50651289",
+  "answers" : [ ]
+}, {
+  "title" : "What Changes When You Upgrade from PostgreSQL 18 to 19",
+  "description" : "Link: https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18 | Score: 107 | Comments: 30 | By: rgoomar",
+  "url" : "https://news.ycombinator.com/item?id=50658063",
+  "answers" : [ ]
+}, {
+  "title" : "The Engineering of Smartphone Cameras",
+  "description" : "Link: https://www.pencilofrays.com/smartphone-lens/ | Score: 45 | Comments: 22 | By: nbernard",
+  "url" : "https://news.ycombinator.com/item?id=50644839",
+  "answers" : [ ]
+}, {
+  "title" : "Cryptography Incident Review Group",
+  "description" : "Link: https://cirg.org/ | Score: 68 | Comments: 31 | By: heavensteeth",
+  "url" : "https://news.ycombinator.com/item?id=50683945",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Archive95, an independent archive of the early web",
+  "description" : "Link: https://archive95.net/ | Score: 112 | Comments: 14 | By: WumboSpasm",
+  "url" : "https://news.ycombinator.com/item?id=50682132",
+  "answers" : [ "Hi, my name is Ian and I&#x27;m the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web&#x27;s formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.<p>The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven&#x27;t managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, <a href=\"http:&#x2F;&#x2F;www.floodgap.com&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;www.floodgap.com&#x2F;</a> is the only other website capable of this.<p>I have been continuously iterating upon Archive95 since 2021, and I feel like I&#x27;ve finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web&#x27;s early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion&#x2F;backup option to the Wayback Machine.<p>More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it&#x27;s only a few gigabytes).<p>I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark." ]
+}, {
+  "title" : "Tilapia are multi-jawed monsters",
+  "description" : "Link: https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/ | Score: 89 | Comments: 26 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50642567",
+  "answers" : [ ]
+}, {
+  "title" : "Conductive Dyes Could Turn Hair into EEG Electrodes",
+  "description" : "Link: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography | Score: 55 | Comments: 14 | By: dverlaeckt80",
+  "url" : "https://news.ycombinator.com/item?id=50659844",
+  "answers" : [ ]
+}, {
+  "title" : "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+  "description" : "Link: https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive | Score: 112 | Comments: 40 | By: zdw",
+  "url" : "https://news.ycombinator.com/item?id=50637487",
+  "answers" : [ ]
+}, {
+  "title" : "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+  "description" : "Link: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive | Score: 196 | Comments: 124 | By: dboreham",
+  "url" : "https://news.ycombinator.com/item?id=50680175",
+  "answers" : [ ]
+}, {
+  "title" : "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "description" : "Link: https://xinyadu.github.io/blog/claude-code-sabotage.html | Score: 965 | Comments: 381 | By: abedelez",
+  "url" : "https://news.ycombinator.com/item?id=50676390",
+  "answers" : [ ]
+} ]
