@@ -1,0 +1,151 @@
+[ {
+  "title" : "Sudoku's Hidden Rule",
+  "description" : "Link: https://cyrusjavan.com/posts/solving-with-uniqueness/ | Score: 264 | Comments: 118 | By: multifasciatus",
+  "url" : "https://news.ycombinator.com/item?id=50695539",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+  "description" : "Score: 145 | Comments: 53 | By: spichakovda",
+  "url" : "https://news.ycombinator.com/item?id=50697631",
+  "answers" : [ "I&#x27;m an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business &quot;might involve dealing with or transacting with digital assets&quot; because I&#x27;m &quot;located in the Russian Federation or the Republic of Belarus&quot;.<p>Both points are wrong:<p>- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.<p>- I&#x27;m an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.<p>The same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.<p>Since then:<p>- 0 decisions, 0 explanations, 0 named contacts<p>- a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline<p>- several support cases: only auto-replies<p>- phone support is now &quot;unavailable&quot; for my account, even during business hours<p>- a GDPR &#x2F; data access request: only an auto-reply so far<p>I&#x27;m not asking for special treatment. I&#x27;m asking Apple to look at the documents it requested and make a decision. Instead, a developer&#x27;s livelihood can be switched off by an automated flag, with no human, no timeline and no way to appeal.<p>I&#x27;m honestly very disappointed. I&#x27;ve built for Apple platforms for years, and I didn&#x27;t expect a company that talks so much about developers to leave one in limbo for more than two months.<p>If anyone at Apple sees this: Team ID 5XJCC23FML. I&#x27;m ready to re-verify my identity today.<p>Has anyone gone through something similar and actually got it resolved?" ]
+}, {
+  "title" : "The state of Rust allocators in 2026: stabilised",
+  "description" : "Link: https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/ | Score: 114 | Comments: 30 | By: fanf2",
+  "url" : "https://news.ycombinator.com/item?id=50676130",
+  "answers" : [ ]
+}, {
+  "title" : "Post-quantum encryption adoption",
+  "description" : "Link: https://radar.cloudflare.com/post-quantum | Score: 293 | Comments: 144 | By: mfiguiere",
+  "url" : "https://news.ycombinator.com/item?id=50693569",
+  "answers" : [ ]
+}, {
+  "title" : "Claude and I found a dwarf planet candidate",
+  "description" : "Link: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate | Score: 384 | Comments: 151 | By: nhatcher",
+  "url" : "https://news.ycombinator.com/item?id=50693649",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...</a>" ]
+}, {
+  "title" : "If you want failover to work well, use it often",
+  "description" : "Link: https://bencane.com/posts/2026-11-25-failover-often/ | Score: 427 | Comments: 114 | By: madflojo",
+  "url" : "https://news.ycombinator.com/item?id=50689816",
+  "answers" : [ ]
+}, {
+  "title" : "Self-hosted software development factory",
+  "description" : "Link: https://kudmitry.com/articles/self-hosted-software-development-factory/ | Score: 196 | Comments: 94 | By: ingve",
+  "url" : "https://news.ycombinator.com/item?id=50693617",
+  "answers" : [ ]
+}, {
+  "title" : "So, how fast is numerical computation in Lean?",
+  "description" : "Link: https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/ | Score: 28 | Comments: 2 | By: matt_d",
+  "url" : "https://news.ycombinator.com/item?id=50675526",
+  "answers" : [ ]
+}, {
+  "title" : "Emulator for Symbolics XL-1200 Lisp machine",
+  "description" : "Link: https://unya.github.io/xl1200-emu/ | Score: 49 | Comments: 5 | By: p_l",
+  "url" : "https://news.ycombinator.com/item?id=50695689",
+  "answers" : [ ]
+}, {
+  "title" : "Cyanobacterium can adapt to simulated Martian conditions",
+  "description" : "Link: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ | Score: 106 | Comments: 32 | By: hackthemack",
+  "url" : "https://news.ycombinator.com/item?id=50693623",
+  "answers" : [ ]
+}, {
+  "title" : "Nearly 2B credentials exposed in a publicly accessible database",
+  "description" : "Link: https://www.expressvpn.com/research/2billion-credentials-exposed | Score: 247 | Comments: 135 | By: basilgohar",
+  "url" : "https://news.ycombinator.com/item?id=50690043",
+  "answers" : [ ]
+}, {
+  "title" : "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+  "description" : "Link: https://arxiv.org/abs/2611.27425 | Score: 235 | Comments: 73 | By: hvp1621",
+  "url" : "https://news.ycombinator.com/item?id=50689903",
+  "answers" : [ ]
+}, {
+  "title" : "Banned from Google?",
+  "description" : "Link: https://bannedfromgoogle.com/ | Score: 612 | Comments: 307 | By: ondas",
+  "url" : "https://news.ycombinator.com/item?id=50693315",
+  "answers" : [ ]
+}, {
+  "title" : "Happy 60th Birthday to PDP-10, running ITS and Zork",
+  "description" : "Link: https://hyperties.org/machine/games/zork/ | Score: 52 | Comments: 3 | By: DonHopkins",
+  "url" : "https://news.ycombinator.com/item?id=50673082",
+  "answers" : [ ]
+}, {
+  "title" : "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+  "description" : "Link: https://health.clevelandclinic.org/ozempic-babies | Score: 255 | Comments: 228 | By: illidan1000",
+  "url" : "https://news.ycombinator.com/item?id=50693701",
+  "answers" : [ ]
+}, {
+  "title" : "Historic Great Lakes Bulker Departs for Boneyard",
+  "description" : "Link: https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard | Score: 24 | Comments: 5 | By: hermitdev",
+  "url" : "https://news.ycombinator.com/item?id=50673375",
+  "answers" : [ ]
+}, {
+  "title" : "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "description" : "Link: https://twitter.com/AndrewCurran_/status/2127127873802911864 | Score: 462 | Comments: 400 | By: bifftastic",
+  "url" : "https://news.ycombinator.com/item?id=50691466",
+  "answers" : [ ]
+}, {
+  "title" : "AWS Launches Quick Docs, Sheets and Slides",
+  "description" : "Link: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work | Score: 23 | Comments: 11 | By: onza",
+  "url" : "https://news.ycombinator.com/item?id=50697450",
+  "answers" : [ ]
+}, {
+  "title" : "Lessons from Charlie Munger's Harvard School Commencement Speech",
+  "description" : "Link: https://www.umr.io/blog/charlie-munger-harvard-speech | Score: 88 | Comments: 33 | By: umerf",
+  "url" : "https://news.ycombinator.com/item?id=50694650",
+  "answers" : [ ]
+}, {
+  "title" : "So, I rewrote my game in C3",
+  "description" : "Link: https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/ | Score: 127 | Comments: 27 | By: lerno",
+  "url" : "https://news.ycombinator.com/item?id=50671342",
+  "answers" : [ ]
+}, {
+  "title" : "Why I can't sell you a €1 email inbox",
+  "description" : "Link: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ | Score: 861 | Comments: 387 | By: amaccuish",
+  "url" : "https://news.ycombinator.com/item?id=50690685",
+  "answers" : [ ]
+}, {
+  "title" : "Underrated reasons to be thankful VI",
+  "description" : "Link: https://dynomight.net/thanks-6/ | Score: 193 | Comments: 66 | By: Curiositry",
+  "url" : "https://news.ycombinator.com/item?id=50690404",
+  "answers" : [ ]
+}, {
+  "title" : "\"This message has been on the screen for almost two hours now.\"",
+  "description" : "Link: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ | Score: 287 | Comments: 173 | By: firloop",
+  "url" : "https://news.ycombinator.com/item?id=50680841",
+  "answers" : [ ]
+}, {
+  "title" : "Mass Destruction of Weapons",
+  "description" : "Link: https://computer.rip/2026-11-22-mass-destruction-of-weapons.html | Score: 83 | Comments: 37 | By: Sniffnoy",
+  "url" : "https://news.ycombinator.com/item?id=50617489",
+  "answers" : [ ]
+}, {
+  "title" : "New York Ban AI Chatbot Toys for 5 Years",
+  "description" : "Link: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot | Score: 169 | Comments: 124 | By: DeepLogin",
+  "url" : "https://news.ycombinator.com/item?id=50635246",
+  "answers" : [ ]
+}, {
+  "title" : "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+  "description" : "Link: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 | Score: 204 | Comments: 141 | By: extasetoi12",
+  "url" : "https://news.ycombinator.com/item?id=50694304",
+  "answers" : [ ]
+}, {
+  "title" : "How to Brew Solar Powered Coffee",
+  "description" : "Link: https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/ | Score: 72 | Comments: 48 | By: Sir_Twist",
+  "url" : "https://news.ycombinator.com/item?id=50669096",
+  "answers" : [ ]
+}, {
+  "title" : "The Math Behind Counter-Strike Surfing",
+  "description" : "Link: https://healeycodes.com/the-math-behind-counter-strike-surfing | Score: 384 | Comments: 63 | By: v3gas",
+  "url" : "https://news.ycombinator.com/item?id=50665337",
+  "answers" : [ ]
+}, {
+  "title" : "Looped Models are Fast Multi-Token Predictors",
+  "description" : "Link: https://arxiv.org/abs/2611.33896 | Score: 104 | Comments: 15 | By: ComputedCamp995",
+  "url" : "https://news.ycombinator.com/item?id=50694426",
+  "answers" : [ ]
+}, {
+  "title" : "Borland's DOS compilers, rebuilt from their own binaries",
+  "description" : "Link: https://github.com/abedegno/borland-reborn | Score: 236 | Comments: 84 | By: frostbyte7",
+  "url" : "https://news.ycombinator.com/item?id=50687448",
+  "answers" : [ ]
+} ]
