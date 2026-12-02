@@ -1,0 +1,151 @@
+[ {
+  "title" : "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "description" : "Link: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html | Score: 312 | Comments: 62 | By: cpach",
+  "url" : "https://news.ycombinator.com/item?id=50736464",
+  "answers" : [ ]
+}, {
+  "title" : "NSA advises immediate transition to post-quantum cryptography",
+  "description" : "Link: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ | Score: 1479 | Comments: 826 | By: intunderflow",
+  "url" : "https://news.ycombinator.com/item?id=50730738",
+  "answers" : [ ]
+}, {
+  "title" : "What to Make of the NSA Advisory",
+  "description" : "Link: https://words.filippo.io/nsa-advisory/ | Score: 439 | Comments: 133 | By: jvdheyden",
+  "url" : "https://news.ycombinator.com/item?id=50734452",
+  "answers" : [ ]
+}, {
+  "title" : "The end of freelance web development",
+  "description" : "Link: https://marcarea.com/weblog/2026/11/04/ai-and-me | Score: 289 | Comments: 249 | By: vishnugupta",
+  "url" : "https://news.ycombinator.com/item?id=50732864",
+  "answers" : [ ]
+}, {
+  "title" : "OpenSSH Post-Quantum Cryptography",
+  "description" : "Link: https://www.openssh.org/pq.html | Score: 159 | Comments: 14 | By: pmontra",
+  "url" : "https://news.ycombinator.com/item?id=50734745",
+  "answers" : [ ]
+}, {
+  "title" : "Anthropic and OpenAI should release their secret internal models",
+  "description" : "Link: https://www.dwarkesh.com/p/no-internal-external-gap | Score: 421 | Comments: 243 | By: jekude",
+  "url" : "https://news.ycombinator.com/item?id=50735572",
+  "answers" : [ ]
+}, {
+  "title" : "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+  "description" : "Link: https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/ | Score: 83 | Comments: 123 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=50719276",
+  "answers" : [ ]
+}, {
+  "title" : "Amber Eye: a Slay the Spire engine approaching top-level play",
+  "description" : "Link: https://8e9f.github.io/amber_eye/ | Score: 153 | Comments: 79 | By: gcmeplz",
+  "url" : "https://news.ycombinator.com/item?id=50733552",
+  "answers" : [ ]
+}, {
+  "title" : "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+  "description" : "Link: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 | Score: 259 | Comments: 740 | By: jonbaer",
+  "url" : "https://news.ycombinator.com/item?id=50730556",
+  "answers" : [ ]
+}, {
+  "title" : "Zig gets improved float parser/formatter",
+  "description" : "Link: https://codeberg.org/ziglang/zig/pulls/37793 | Score: 143 | Comments: 33 | By: Retro_Dev",
+  "url" : "https://news.ycombinator.com/item?id=50733624",
+  "answers" : [ ]
+}, {
+  "title" : "AI adoption is an org design problem",
+  "description" : "Link: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem | Score: 103 | Comments: 71 | By: kevinmannix",
+  "url" : "https://news.ycombinator.com/item?id=50733215",
+  "answers" : [ ]
+}, {
+  "title" : "Laravel Go",
+  "description" : "Link: https://github.com/laravel/go | Score: 122 | Comments: 106 | By: adrianthedev",
+  "url" : "https://news.ycombinator.com/item?id=50733083",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+  "description" : "Link: https://guitarist.tools | Score: 49 | Comments: 16 | By: mgechev",
+  "url" : "https://news.ycombinator.com/item?id=50735795",
+  "answers" : [ ]
+}, {
+  "title" : "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+  "description" : "Link: https://therightsmonster.org/ | Score: 27 | Comments: 25 | By: andyjohnson0",
+  "url" : "https://news.ycombinator.com/item?id=50736019",
+  "answers" : [ ]
+}, {
+  "title" : "Truss: A programming language optimized for agent-written software",
+  "description" : "Link: https://github.com/finiteloop/truss | Score: 91 | Comments: 65 | By: sram1337",
+  "url" : "https://news.ycombinator.com/item?id=50733838",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Who is hiring? (December 2026)",
+  "description" : "Score: 154 | Comments: 199 | By: whoishiring",
+  "url" : "https://news.ycombinator.com/item?id=50716606",
+  "answers" : [ "Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is <i>not</i> an option.<p>Please only post if you personally are part of the hiring company—no\nrecruiting firms or job boards. One post per company. If it isn&#x27;t a household name,\nexplain what your company does.<p>Please only post if you are actively filling a position and are committed\nto replying to applicants.<p>Commenters: please don&#x27;t reply to job posts to complain about\nsomething. It&#x27;s off topic here.<p>Readers: please only email if you are personally interested in the job.<p>Searchers: try <a href=\"https:&#x2F;&#x2F;gethnjobs.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;gethnjobs.com&#x2F;</a>, <a href=\"https:&#x2F;&#x2F;hnwork.app\" rel=\"nofollow\">https:&#x2F;&#x2F;hnwork.app</a>,\n<a href=\"https:&#x2F;&#x2F;dheerajck.github.io&#x2F;hnwhoishiring&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;dheerajck.github.io&#x2F;hnwhoishiring&#x2F;</a>, <a href=\"http:&#x2F;&#x2F;nchelluri.github.io&#x2F;hnjobs&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;nchelluri.github.io&#x2F;hnjobs&#x2F;</a>,\n<a href=\"https:&#x2F;&#x2F;hnjobs.emilburzo.com\" rel=\"nofollow\">https:&#x2F;&#x2F;hnjobs.emilburzo.com</a>.<p>Don&#x27;t miss this other fine thread: <i>Who wants to be hired?</i> <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50716605\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50716605</a>" ]
+}, {
+  "title" : "Subminute CI",
+  "description" : "Link: https://engineering.moab.com/posts/subminute-ci/ | Score: 123 | Comments: 46 | By: tamentis",
+  "url" : "https://news.ycombinator.com/item?id=50732761",
+  "answers" : [ ]
+}, {
+  "title" : "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+  "description" : "Link: https://deepmind.google/models/gemma/cellgemma/ | Score: 559 | Comments: 111 | By: estebandalelr",
+  "url" : "https://news.ycombinator.com/item?id=50726701",
+  "answers" : [ ]
+}, {
+  "title" : "Kagi Us-East4 Outage",
+  "description" : "Link: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95 | Score: 80 | Comments: 21 | By: natebc",
+  "url" : "https://news.ycombinator.com/item?id=50733106",
+  "answers" : [ ]
+}, {
+  "title" : "Meta Announces IRL App",
+  "description" : "Link: https://irl.meta.com/ | Score: 77 | Comments: 63 | By: brianhama",
+  "url" : "https://news.ycombinator.com/item?id=50732953",
+  "answers" : [ ]
+}, {
+  "title" : "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+  "description" : "Link: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396 | Score: 122 | Comments: 133 | By: cf100clunk",
+  "url" : "https://news.ycombinator.com/item?id=50731512",
+  "answers" : [ ]
+}, {
+  "title" : "The Uberization of Software",
+  "description" : "Link: https://lsrx.net/blog/the-uberization-of-software | Score: 25 | Comments: 9 | By: LSRX",
+  "url" : "https://news.ycombinator.com/item?id=50735630",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+  "description" : "Link: https://pryzmera.com/ | Score: 93 | Comments: 37 | By: RedMindZ",
+  "url" : "https://news.ycombinator.com/item?id=50730306",
+  "answers" : [ "In September of 2021, my father told me he was struggling to open PDFs.\nAs part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software,\nand we could not find any PDF viewer that would render them at more than a few frames per second.<p>I thought that if we simply converted those paths into triangles the GPU could just blast through them.\nToday, after more than 5 years and 3 iterations in 3 different languages,\nI would like to share with you the 3rd iteration of my PDF viewer:\nNamed &quot;Pryzmera&quot;, I wrote it by hand with the goal to render those CAD PDFs at interactive frame rates,\nand with the intention to make every feature as fast as I could possibly imagine it to be.<p>When Pryzmera opens a document, it first starts by interpreting each page.\nAs a page is interpreted, it generates small clipping &amp; tessellation jobs that run in parallel.\nClipping &amp; tessellation is performed by Pryzmera&#x27;s own tessellator and produces the initial geometry for the page.\nThis geometry is then collected and jointly optimized to produce a final GPU representation that mostly consists of colored&#x2F;textured triangles.\nThe representation is completely static, which in turn makes rendering performance (FPS) almost static, even when the view changes (e.g. panning&#x2F;zooming&#x2F;rotating).\nOnce the representation is uploaded to the GPU, rendering a page typically requires only 3-4 draw calls.<p>On my machine (GTX1080&#x2F;i7-5820k), Pryzmera can render my father&#x27;s CAD PDFs at hundreds (and sometimes thousands) of frames per second. Compared to Adobe Acrobat:<p>- Loading is about 2-10x faster (depending on how Acrobat is feeling on the day)<p>- Rendering is about 1200-5700x faster (depending on Pryzmera&#x27;s graphics settings)<p>- Text search is about 100x faster (although it&#x27;s hard to measure Acrobat&#x27;s performance here)<p>- And this trend continues...<p>If you would like to test the performance yourself, you can press F8 to bring up the render stats, including FPS and VRAM usage breakdown;\nYou can try this stress-test file I made that is rather representative of the PDFs generated by CAD software: <a href=\"https:&#x2F;&#x2F;pryzmera.com&#x2F;stress_test.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;pryzmera.com&#x2F;stress_test.pdf</a><p>And if you are curious about any of the technical details, or anything else, ask away!" ]
+}, {
+  "title" : "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+  "description" : "Link: https://gamemaker.io/en/blog/gamemaker-ai-contributions | Score: 190 | Comments: 195 | By: ivorius",
+  "url" : "https://news.ycombinator.com/item?id=50729675",
+  "answers" : [ ]
+}, {
+  "title" : "NPM crossed 1T monthly downloads in September",
+  "description" : "Link: https://jonchurch.com/npm-global-trend/ | Score: 54 | Comments: 28 | By: jonchurch_",
+  "url" : "https://news.ycombinator.com/item?id=50733695",
+  "answers" : [ ]
+}, {
+  "title" : "Getting to Go: The Journey of Go's Garbage Collector (2018)",
+  "description" : "Link: https://go.dev/blog/ismmkeynote | Score: 40 | Comments: 4 | By: valyala",
+  "url" : "https://news.ycombinator.com/item?id=50701715",
+  "answers" : [ ]
+}, {
+  "title" : "Finding faster quantum algorithms with agents and formal verification",
+  "description" : "Link: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ | Score: 95 | Comments: 19 | By: rbanffy",
+  "url" : "https://news.ycombinator.com/item?id=50731215",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Who wants to be hired? (December 2026)",
+  "description" : "Score: 73 | Comments: 439 | By: whoishiring",
+  "url" : "https://news.ycombinator.com/item?id=50716605",
+  "answers" : [ "Share your information if you are looking for work. Please use this format:<p><pre><code>  Location:\n  Remote:\n  Willing to relocate:\n  Technologies:\n  Résumé&#x2F;CV:\n  Email:\n</code></pre>\nPlease only post if you are personally looking for work. Agencies, recruiters, job boards,\nand so on, are off topic here.<p>Readers: please only email these addresses to discuss work opportunities.<p>Searchers: try <a href=\"https:&#x2F;&#x2F;www.wantstobehired.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wantstobehired.com</a>." ]
+}, {
+  "title" : "Canard Digérateur de Vaucanson (Vaucanson's Digesting Duck)",
+  "description" : "Link: https://www.atlasobscura.com/places/canard-digerateur-de-vaucanson-vaucansons-digesting-duck | Score: 7 | Comments: 1 | By: Bluestein",
+  "url" : "https://news.ycombinator.com/item?id=50703811",
+  "answers" : [ ]
+}, {
+  "title" : "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+  "description" : "Link: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244 | Score: 1 | Comments: 0 | By: adawg4",
+  "url" : "https://news.ycombinator.com/item?id=50727977",
+  "answers" : [ ]
+} ]
