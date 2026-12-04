@@ -1,0 +1,151 @@
+[ {
+  "title" : "I quit big tech to build with AI",
+  "description" : "Link: https://drawsolve.com/blog/building-with-ai | Score: 114 | Comments: 73 | By: James_Stryker_D",
+  "url" : "https://news.ycombinator.com/item?id=50754860",
+  "answers" : [ "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild." ]
+}, {
+  "title" : "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "description" : "Link: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 | Score: 214 | Comments: 46 | By: bobbitybobob",
+  "url" : "https://news.ycombinator.com/item?id=50751970",
+  "answers" : [ ]
+}, {
+  "title" : "How far behind are open-weight models?",
+  "description" : "Link: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html | Score: 544 | Comments: 444 | By: ModelForge",
+  "url" : "https://news.ycombinator.com/item?id=50748168",
+  "answers" : [ ]
+}, {
+  "title" : "Rex is now available to everyone",
+  "description" : "Link: https://www.superlogical.com/updates/rex-available-to-everyone | Score: 680 | Comments: 239 | By: kylebarron",
+  "url" : "https://news.ycombinator.com/item?id=50749139",
+  "answers" : [ ]
+}, {
+  "title" : "Post-quantum key exchange in Tailscale v1.106",
+  "description" : "Link: https://tailscale.com/blog/pqc-key-exchange | Score: 330 | Comments: 53 | By: tatersolid",
+  "url" : "https://news.ycombinator.com/item?id=50750276",
+  "answers" : [ ]
+}, {
+  "title" : "Cloudflare will be fully post-quantum in 2027",
+  "description" : "Link: https://blog.cloudflare.com/project-quantum-leap/ | Score: 769 | Comments: 410 | By: jupenur",
+  "url" : "https://news.ycombinator.com/item?id=50744609",
+  "answers" : [ ]
+}, {
+  "title" : "Laravel for COBOL",
+  "description" : "Link: https://github.com/pihedy/laravel-cobol | Score: 388 | Comments: 122 | By: choult",
+  "url" : "https://news.ycombinator.com/item?id=50748433",
+  "answers" : [ ]
+}, {
+  "title" : "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+  "description" : "Link: https://github.com/MiniMax-AI/MiniMax-M4 | Score: 427 | Comments: 147 | By: cmrdporcupine",
+  "url" : "https://news.ycombinator.com/item?id=50747624",
+  "answers" : [ ]
+}, {
+  "title" : "Prelude 9B open European model",
+  "description" : "Link: https://openeurollm.eu/blog/prelude-announcement | Score: 826 | Comments: 206 | By: magru",
+  "url" : "https://news.ycombinator.com/item?id=50749376",
+  "answers" : [ ]
+}, {
+  "title" : "Qwen4-35B-A3B",
+  "description" : "Link: https://huggingface.co/Qwen/Qwen4-35B-A3B | Score: 65 | Comments: 6 | By: Philpax",
+  "url" : "https://news.ycombinator.com/item?id=50755448",
+  "answers" : [ ]
+}, {
+  "title" : "How to hard-fork to save most funds in a quantum emergency (2024)",
+  "description" : "Link: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 | Score: 135 | Comments: 40 | By: olaird25",
+  "url" : "https://news.ycombinator.com/item?id=50751763",
+  "answers" : [ ]
+}, {
+  "title" : "macOS 27.3: New \"Accessibility\" Permission Warning",
+  "description" : "Link: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ | Score: 229 | Comments: 163 | By: latexr",
+  "url" : "https://news.ycombinator.com/item?id=50752861",
+  "answers" : [ ]
+}, {
+  "title" : "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+  "description" : "Link: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding | Score: 181 | Comments: 100 | By: thehoff",
+  "url" : "https://news.ycombinator.com/item?id=50736151",
+  "answers" : [ ]
+}, {
+  "title" : "Fingerprinting Chess Players by Their Move Timings",
+  "description" : "Link: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings | Score: 97 | Comments: 29 | By: healeycodes",
+  "url" : "https://news.ycombinator.com/item?id=50747426",
+  "answers" : [ ]
+}, {
+  "title" : "Launching S3 Wormhole",
+  "description" : "Link: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html | Score: 165 | Comments: 47 | By: lewww",
+  "url" : "https://news.ycombinator.com/item?id=50736311",
+  "answers" : [ ]
+}, {
+  "title" : "Jensen Huang’s defiant approach during appearance before Senate committee",
+  "description" : "Link: https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031 | Score: 105 | Comments: 303 | By: JumpCrisscross",
+  "url" : "https://news.ycombinator.com/item?id=50753804",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;china&#x2F;us-senators-grill-nvidia...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-security-clearance-testimony.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;03&#x2F;business&#x2F;jensen-huang-sec...</a>, <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;6Yopp</a>" ]
+}, {
+  "title" : "Flux 3.1 Image",
+  "description" : "Link: https://bfl.ai/blog/flux-3-1 | Score: 109 | Comments: 35 | By: leumon",
+  "url" : "https://news.ycombinator.com/item?id=50750293",
+  "answers" : [ ]
+}, {
+  "title" : "Personal Finance in Claude",
+  "description" : "Link: https://claude.com/resources/articles/introducing-personal-finance-in-claude | Score: 66 | Comments: 87 | By: alwillis",
+  "url" : "https://news.ycombinator.com/item?id=50754549",
+  "answers" : [ ]
+}, {
+  "title" : "Certificate Transparency Search: All CT Logs, Free JSON API",
+  "description" : "Link: https://ctlogs.dev/ | Score: 10 | Comments: 0 | By: sea-gold",
+  "url" : "https://news.ycombinator.com/item?id=50754944",
+  "answers" : [ ]
+}, {
+  "title" : "Honeypots that hack the hacking agent back",
+  "description" : "Link: https://github.com/NebuSec/ArtexPot | Score: 42 | Comments: 13 | By: _____k",
+  "url" : "https://news.ycombinator.com/item?id=50752625",
+  "answers" : [ ]
+}, {
+  "title" : "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+  "description" : "Link: https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html | Score: 150 | Comments: 51 | By: zeristor",
+  "url" : "https://news.ycombinator.com/item?id=50713045",
+  "answers" : [ ]
+}, {
+  "title" : "NixOS 26.11",
+  "description" : "Link: https://nixos.org/blog/announcements/2026/nixos-2611/ | Score: 407 | Comments: 171 | By: lostmsu",
+  "url" : "https://news.ycombinator.com/item?id=50751083",
+  "answers" : [ ]
+}, {
+  "title" : "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+  "description" : "Link: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer | Score: 31 | Comments: 25 | By: nilbus",
+  "url" : "https://news.ycombinator.com/item?id=50752914",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+  "description" : "Link: https://playground.archlang.uk/ | Score: 193 | Comments: 57 | By: chanmeng",
+  "url" : "https://news.ycombinator.com/item?id=50706368",
+  "answers" : [ ]
+}, {
+  "title" : "All software sucks (2007)",
+  "description" : "Link: https://harmful.cat-v.org/software/ | Score: 187 | Comments: 217 | By: archargelod",
+  "url" : "https://news.ycombinator.com/item?id=50745164",
+  "answers" : [ ]
+}, {
+  "title" : "The post-quantum right answers for December 2026",
+  "description" : "Link: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ | Score: 10 | Comments: 9 | By: DASD",
+  "url" : "https://news.ycombinator.com/item?id=50754649",
+  "answers" : [ ]
+}, {
+  "title" : "Transferring Human Thoughts into Qwen",
+  "description" : "Link: https://ruxytrace.com/research/thought-transfer/ | Score: 217 | Comments: 114 | By: pioborgelt",
+  "url" : "https://news.ycombinator.com/item?id=50745210",
+  "answers" : [ ]
+}, {
+  "title" : "This Lady Is Hitting Every Shop in NYC (2024)",
+  "description" : "Link: https://annekadet.substack.com/p/locavore | Score: 104 | Comments: 45 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=50702816",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+  "description" : "Link: https://github.com/giovantenne/nixorium | Score: 129 | Comments: 49 | By: zener79",
+  "url" : "https://news.ycombinator.com/item?id=50746009",
+  "answers" : [ ]
+}, {
+  "title" : "What Could Object Pascal Look Like in 2030?",
+  "description" : "Link: https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/ | Score: 72 | Comments: 34 | By: carteragecat",
+  "url" : "https://news.ycombinator.com/item?id=50745638",
+  "answers" : [ ]
+} ]
