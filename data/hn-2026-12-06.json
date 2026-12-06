@@ -1,0 +1,151 @@
+[ {
+  "title" : "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "description" : "Link: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 | Score: 149 | Comments: 27 | By: weeha",
+  "url" : "https://news.ycombinator.com/item?id=50781297",
+  "answers" : [ ]
+}, {
+  "title" : "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "description" : "Link: https://microsoft.ai/news/mai-transcribe-2-5/ | Score: 214 | Comments: 60 | By: gmays",
+  "url" : "https://news.ycombinator.com/item?id=50780836",
+  "answers" : [ ]
+}, {
+  "title" : "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+  "description" : "Link: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m | Score: 50 | Comments: 21 | By: lucamark",
+  "url" : "https://news.ycombinator.com/item?id=50781892",
+  "answers" : [ ]
+}, {
+  "title" : "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "description" : "Link: https://www.anthropic.com/news/joint-statement-cryptography | Score: 1101 | Comments: 736 | By: aghuang",
+  "url" : "https://news.ycombinator.com/item?id=50775641",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>" ]
+}, {
+  "title" : "Minisign 2 Is Here",
+  "description" : "Link: https://00f.net/2026/12/04/minisign2/ | Score: 54 | Comments: 7 | By: chmaynard",
+  "url" : "https://news.ycombinator.com/item?id=50781605",
+  "answers" : [ ]
+}, {
+  "title" : "The bitter lesson for agent memory",
+  "description" : "Link: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | Score: 323 | Comments: 110 | By: tosh",
+  "url" : "https://news.ycombinator.com/item?id=50779419",
+  "answers" : [ ]
+}, {
+  "title" : "Gaia unveils two-billion-star map of our galaxy and beyond",
+  "description" : "Link: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond | Score: 162 | Comments: 61 | By: rexbee",
+  "url" : "https://news.ycombinator.com/item?id=50780204",
+  "answers" : [ ]
+}, {
+  "title" : "Open Music Theory",
+  "description" : "Link: https://viva.pressbooks.pub/openmusictheory/ | Score: 159 | Comments: 26 | By: gregsadetsky",
+  "url" : "https://news.ycombinator.com/item?id=50780145",
+  "answers" : [ ]
+}, {
+  "title" : "Snakes can cartwheel, hilarious new slow-motion footage shows",
+  "description" : "Link: https://www.sciencefocus.com/news/snakes-cartwheel-footage | Score: 95 | Comments: 17 | By: ColinWright",
+  "url" : "https://news.ycombinator.com/item?id=50722008",
+  "answers" : [ ]
+}, {
+  "title" : "I gave Claude a $100 drone and some instructions",
+  "description" : "Link: https://oleksgorpynich.com/blog/claude-drone | Score: 195 | Comments: 64 | By: oleksg",
+  "url" : "https://news.ycombinator.com/item?id=50778976",
+  "answers" : [ ]
+}, {
+  "title" : "OpenBridge, a modern standard for industrial UIs",
+  "description" : "Link: https://www.openbridge.no | Score: 314 | Comments: 63 | By: starkparker",
+  "url" : "https://news.ycombinator.com/item?id=50778049",
+  "answers" : [ ]
+}, {
+  "title" : "The need for at least a third mobile OS option",
+  "description" : "Link: https://blog.ovalerio.net/archives/3359 | Score: 273 | Comments: 186 | By: brazukadev",
+  "url" : "https://news.ycombinator.com/item?id=50776982",
+  "answers" : [ ]
+}, {
+  "title" : "Two-Photon Mesoscope",
+  "description" : "Link: https://github.com/benkrasnow/Two_photon_mesoscope | Score: 58 | Comments: 8 | By: tobr",
+  "url" : "https://news.ycombinator.com/item?id=50727227",
+  "answers" : [ ]
+}, {
+  "title" : "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "description" : "Link: https://github.com/ActionRetro/nugget-linux | Score: 131 | Comments: 36 | By: hochmartinez",
+  "url" : "https://news.ycombinator.com/item?id=50779630",
+  "answers" : [ ]
+}, {
+  "title" : "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+  "description" : "Link: https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens | Score: 5 | Comments: 0 | By: tsaki",
+  "url" : "https://news.ycombinator.com/item?id=50728683",
+  "answers" : [ ]
+}, {
+  "title" : "Mistral Vibe: The coding agent for chonky codebases",
+  "description" : "Link: https://mistral.ai/products/vibe/ | Score: 418 | Comments: 143 | By: doener",
+  "url" : "https://news.ycombinator.com/item?id=50774578",
+  "answers" : [ ]
+}, {
+  "title" : "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "description" : "Link: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key | Score: 68 | Comments: 10 | By: tomrod",
+  "url" : "https://news.ycombinator.com/item?id=50780294",
+  "answers" : [ ]
+}, {
+  "title" : "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+  "description" : "Link: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 | Score: 13 | Comments: 5 | By: sucuri2",
+  "url" : "https://news.ycombinator.com/item?id=50781441",
+  "answers" : [ ]
+}, {
+  "title" : "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+  "description" : "Link: https://github.com/baidu/Unlimited-SVG/ | Score: 79 | Comments: 2 | By: tingletech",
+  "url" : "https://news.ycombinator.com/item?id=50717499",
+  "answers" : [ ]
+}, {
+  "title" : "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+  "description" : "Link: https://www.youtube.com/watch?v=-1AajkwngqM | Score: 46 | Comments: 12 | By: froh",
+  "url" : "https://news.ycombinator.com/item?id=50755200",
+  "answers" : [ ]
+}, {
+  "title" : "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+  "description" : "Link: https://dreamstation.systems/personal/dkimdebian.html | Score: 212 | Comments: 35 | By: robinpie",
+  "url" : "https://news.ycombinator.com/item?id=50776787",
+  "answers" : [ ]
+}, {
+  "title" : "Yes, P-256 is probably cooked",
+  "description" : "Link: https://www.int08h.com/post/how-cooked-are-your-keys/ | Score: 323 | Comments: 171 | By: int08h",
+  "url" : "https://news.ycombinator.com/item?id=50775795",
+  "answers" : [ ]
+}, {
+  "title" : "Practical Quantum Safe Bitcoin",
+  "description" : "Link: https://github.com/EspressoSystems/PQSB | Score: 40 | Comments: 39 | By: jv22222",
+  "url" : "https://news.ycombinator.com/item?id=50780464",
+  "answers" : [ ]
+}, {
+  "title" : "Owls in Towels",
+  "description" : "Link: https://owlsintowels.org/ | Score: 473 | Comments: 46 | By: jjgreen",
+  "url" : "https://news.ycombinator.com/item?id=50761662",
+  "answers" : [ ]
+}, {
+  "title" : "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+  "description" : "Link: https://polyproto.org/blog/2026/12/04/pqc-situation/ | Score: 18 | Comments: 3 | By: matanyall",
+  "url" : "https://news.ycombinator.com/item?id=50781274",
+  "answers" : [ ]
+}, {
+  "title" : "They should be dead: how snow insects survive freezing temps",
+  "description" : "Link: https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/ | Score: 18 | Comments: 3 | By: titusblair",
+  "url" : "https://news.ycombinator.com/item?id=50762542",
+  "answers" : [ ]
+}, {
+  "title" : "Cryptography rumors are getting more specific",
+  "description" : "Link: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ | Score: 201 | Comments: 131 | By: christophetd",
+  "url" : "https://news.ycombinator.com/item?id=50777765",
+  "answers" : [ ]
+}, {
+  "title" : "Investigating Phantom Memory in Kubernetes",
+  "description" : "Link: https://hatchet.run/blog/kubernetes-phantom-memory | Score: 16 | Comments: 1 | By: abelanger",
+  "url" : "https://news.ycombinator.com/item?id=50716402",
+  "answers" : [ ]
+}, {
+  "title" : "Science fiction for people who hate science fiction",
+  "description" : "Link: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ | Score: 118 | Comments: 187 | By: rdmuser",
+  "url" : "https://news.ycombinator.com/item?id=50777858",
+  "answers" : [ ]
+}, {
+  "title" : "Claude Coke: Would Al agents buy cocaine from the dark web?",
+  "description" : "Link: https://ghollbeck.github.io/claude-coke-blog/ | Score: 75 | Comments: 46 | By: flawn",
+  "url" : "https://news.ycombinator.com/item?id=50779417",
+  "answers" : [ ]
+} ]
