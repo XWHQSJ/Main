@@ -1,0 +1,151 @@
+[ {
+  "title" : "Local LLM Development is here?",
+  "description" : "Link: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ | Score: 36 | Comments: 30 | By: mpweiher",
+  "url" : "https://news.ycombinator.com/item?id=50806994",
+  "answers" : [ ]
+}, {
+  "title" : "Ten years ago I asked HN for help",
+  "description" : "Score: 598 | Comments: 88 | By: throwAwayXYZ69",
+  "url" : "https://news.ycombinator.com/item?id=50805617",
+  "answers" : [ "2016: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183<p>2018: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688<p>10 years ago today, I posted on here because I didn&#x27;t know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly\napplied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying around 30k€ a year, barely enough to pay rent and eat. I turned them down and was starting to regret it as the as the rejections piled up.<p>I asked HN what to do, and most people said roughly the same thing: take any job, and see a doctor. I took the first part seriously. It took +250 applications, but in 2018 I came back to say things had gotten better: a job, my own tiny place, I&#x27;d lost weight and was exercising.<p>Getting a job and putting my life back on track helped a lot, but it didn&#x27;t cure the depression. Last year I finally followed the 2nd advice and sought medical help. I was diagnosed with ADHD and mild depression, and I&#x27;m being treated for both. I should have done it sooner. I read so much about ADHD overdiagnosis that I convinced myself getting assessed would just be looking for an excuse.<p>It&#x27;s easy to be nice to someone whose story has already worked out. In 2016 mine hadn&#x27;t, and people still took the time to write thoughtful replies, some with practical advice and some just offering to listen. A few offered to talk privately, and I took some of them up on it. I think about those conversations more than I expected to.<p>Today I&#x27;m a staff engineer, and a lot of my time goes into hiring and mentoring junior developers. The junior hiring problem was already there in 2016. Someone in my 2018 thread pointed out that a lot of companies didn&#x27;t have the bandwidth to train new grads and would rather hire someone with four years of experience. AI has given companies another reason to avoid hiring juniors, but the reluctance itself isn&#x27;t new.<p>I don&#x27;t buy that junior developers are no longer needed. The juniors I work with get things done with AI tools faster than I ever could at that stage. They can also go the wrong way faster, and catching that is increasingly what mentoring looks like: helping people use the tools without outsourcing the learning that makes them good engineers. If you&#x27;re hiring and have the room, AI is a reason to get more juniors, not an excuse to stop.<p>I ended my 2018 post with &quot;be kind when you can&quot;, and I still stand by that. I know this is survivorship bias talking, and not everyone&#x27;s story turns out like mine. I don&#x27;t have a formula. I just know that talking to people made a difference for me.<p>If you&#x27;re somewhere tonight feeling stuck and worried about what comes next, reach out to someone. It doesn&#x27;t have to be a big speech or even a coherent explanation of how you feel. I did it ten years ago, and people answered. Some of them stayed with me for 10 years." ]
+}, {
+  "title" : "Thank You HN: Six Years of Mathematics",
+  "description" : "Score: 1111 | Comments: 128 | By: susam",
+  "url" : "https://news.ycombinator.com/item?id=50798828",
+  "answers" : [ "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.<p>I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html\" rel=\"nofollow\">https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!" ]
+}, {
+  "title" : "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "description" : "Link: https://www.openwall.com/lists/oss-security/2026/12/07/3 | Score: 659 | Comments: 152 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50800677",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</a>" ]
+}, {
+  "title" : "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+  "description" : "Link: https://carol-lyh.github.io/Jeveration/ | Score: 75 | Comments: 11 | By: Naracion",
+  "url" : "https://news.ycombinator.com/item?id=50805459",
+  "answers" : [ ]
+}, {
+  "title" : "Nokia Composer in 512 Bytes",
+  "description" : "Link: https://zserge.com/posts/nokia/ | Score: 27 | Comments: 6 | By: sph",
+  "url" : "https://news.ycombinator.com/item?id=50783076",
+  "answers" : [ ]
+}, {
+  "title" : "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+  "description" : "Link: https://questdb.com/careers/core-database-engineer/ | Score: 1 | Comments: 0 | By: nhourcard",
+  "url" : "https://news.ycombinator.com/item?id=50807128",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Is learning a waste of time?",
+  "description" : "Score: 789 | Comments: 684 | By: dylanhouli",
+  "url" : "https://news.ycombinator.com/item?id=50797973",
+  "answers" : [ "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn&#x27;t seem all that far fetched when looking 5-10 years into the future) what&#x27;s the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won&#x27;t just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I&#x27;m not so sure. And I don&#x27;t know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?" ]
+}, {
+  "title" : "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+  "description" : "Link: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ | Score: 280 | Comments: 149 | By: wglb",
+  "url" : "https://news.ycombinator.com/item?id=50803268",
+  "answers" : [ ]
+}, {
+  "title" : "Finding a zero-day RCE in Zoom's custom video codec",
+  "description" : "Link: https://mrbruh.com/zoom/ | Score: 248 | Comments: 43 | By: mtlynch",
+  "url" : "https://news.ycombinator.com/item?id=50803168",
+  "answers" : [ ]
+}, {
+  "title" : "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+  "description" : "Link: https://twitter.com/__alpoge__/status/2130080183470411888 | Score: 401 | Comments: 342 | By: magoghm",
+  "url" : "https://news.ycombinator.com/item?id=50802204",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "description" : "Score: 394 | Comments: 359 | By: nonethewiser",
+  "url" : "https://news.ycombinator.com/item?id=50796504",
+  "answers" : [ "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, skills etc. don&#x27;t really tip the scales in terms of final output.<p>This is not to say workflows don&#x27;t matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability." ]
+}, {
+  "title" : "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+  "description" : "Link: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ | Score: 302 | Comments: 107 | By: talboren",
+  "url" : "https://news.ycombinator.com/item?id=50800830",
+  "answers" : [ ]
+}, {
+  "title" : "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+  "description" : "Score: 29 | Comments: 3 | By: _samt_",
+  "url" : "https://news.ycombinator.com/item?id=50782864",
+  "answers" : [ "Hi all,<p>Clx 0.6.0 is out. It&#x27;s an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.<p>The main highlight in 0.6.0 is that clx now pass the official Lua 5.5.1 test suite across Linux, macOS, and Windows.<p>Website : https:&#x2F;&#x2F;samyeyo.github.io&#x2F;clx\nCode and changelog: https:&#x2F;&#x2F;github.com&#x2F;samyeyo&#x2F;clx" ]
+}, {
+  "title" : "They are vibecoding in the field",
+  "description" : "Link: https://fig.blue/posts/they-are-vibecoding-in-the-field/ | Score: 598 | Comments: 323 | By: nathanfig",
+  "url" : "https://news.ycombinator.com/item?id=50797510",
+  "answers" : [ ]
+}, {
+  "title" : "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+  "description" : "Link: https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/ | Score: 76 | Comments: 49 | By: kkk4seis",
+  "url" : "https://news.ycombinator.com/item?id=50773291",
+  "answers" : [ ]
+}, {
+  "title" : "Deep Research Agents to Try in 2027",
+  "description" : "Link: https://extranous.com/blog/top-deep-research-ai-tools-2027/ | Score: 5 | Comments: 1 | By: hek2sch",
+  "url" : "https://news.ycombinator.com/item?id=50807101",
+  "answers" : [ ]
+}, {
+  "title" : "Chrome Prerendering Is Weird",
+  "description" : "Link: https://tombennet.dev/blog/chrome-prerendering-is-weird | Score: 48 | Comments: 13 | By: bucket2015",
+  "url" : "https://news.ycombinator.com/item?id=50773985",
+  "answers" : [ ]
+}, {
+  "title" : "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+  "description" : "Link: https://zhoujingyu.com/nedo/ | Score: 134 | Comments: 17 | By: lnyan",
+  "url" : "https://news.ycombinator.com/item?id=50803387",
+  "answers" : [ ]
+}, {
+  "title" : "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "description" : "Link: https://cohere.com/blog/transcribe-2 | Score: 384 | Comments: 111 | By: handfuloflight",
+  "url" : "https://news.ycombinator.com/item?id=50799662",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+  "description" : "Link: https://defyallchallenges.com/ | Score: 401 | Comments: 87 | By: blnkhz",
+  "url" : "https://news.ycombinator.com/item?id=50799160",
+  "answers" : [ ]
+}, {
+  "title" : "Small acts of kindness matter more than you think (2023)",
+  "description" : "Link: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap | Score: 394 | Comments: 230 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=50797321",
+  "answers" : [ ]
+}, {
+  "title" : "Critical Vulnerability Chain in TeamViewer Clients",
+  "description" : "Link: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ | Score: 560 | Comments: 151 | By: gaybees",
+  "url" : "https://news.ycombinator.com/item?id=50793983",
+  "answers" : [ ]
+}, {
+  "title" : "Real Tracks Are Becoming Too Expensive for Racing Games",
+  "description" : "Link: https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games | Score: 91 | Comments: 125 | By: haunter",
+  "url" : "https://news.ycombinator.com/item?id=50767286",
+  "answers" : [ ]
+}, {
+  "title" : "Asked coding agents to record the problems while working, they recorded nothing",
+  "description" : "Link: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ | Score: 20 | Comments: 5 | By: nvmdbljstm",
+  "url" : "https://news.ycombinator.com/item?id=50805448",
+  "answers" : [ ]
+}, {
+  "title" : "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+  "description" : "Link: https://est900.com/writeup | Score: 58 | Comments: 3 | By: titusblair",
+  "url" : "https://news.ycombinator.com/item?id=50776954",
+  "answers" : [ ]
+}, {
+  "title" : "Cursed circuits #7: incandescent gain control",
+  "description" : "Link: https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain | Score: 4 | Comments: 0 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50770347",
+  "answers" : [ ]
+}, {
+  "title" : "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+  "description" : "Link: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ | Score: 575 | Comments: 187 | By: quintussss",
+  "url" : "https://news.ycombinator.com/item?id=50793627",
+  "answers" : [ ]
+}, {
+  "title" : "First footage of an anglerfish sucking prey into its toothed maw",
+  "description" : "Link: https://www.cbc.ca/lite/story/9.7447059 | Score: 108 | Comments: 25 | By: colinprince",
+  "url" : "https://news.ycombinator.com/item?id=50780079",
+  "answers" : [ ]
+}, {
+  "title" : "Beyond the Theorem Economy",
+  "description" : "Link: https://davidbessis.substack.com/p/beyond-the-theorem-economy | Score: 106 | Comments: 36 | By: jlev1",
+  "url" : "https://news.ycombinator.com/item?id=50802424",
+  "answers" : [ "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.<p>In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one of the few people who doesn’t embellish and isn’t histrionic (in either the pro- or anti-AI directions), but who actually articulates very well what many mathematicians think and value, and why, without shying away from the hard questions we face as a profession. He’s a very good writer too." ]
+} ]
