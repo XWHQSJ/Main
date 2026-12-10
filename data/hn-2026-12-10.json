@@ -1,0 +1,151 @@
+[ {
+  "title" : "GitHub Sponsors took a $1k fee on a $1k donation",
+  "description" : "Link: https://hyperknot.com/blog/github-sponsors-fee-bug/ | Score: 1772 | Comments: 378 | By: hyperknot",
+  "url" : "https://news.ycombinator.com/item?id=50837118",
+  "answers" : [ ]
+}, {
+  "title" : "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+  "description" : "Link: https://maccus.fr/en/theta-danish-social-network/ | Score: 528 | Comments: 229 | By: qznc",
+  "url" : "https://news.ycombinator.com/item?id=50836606",
+  "answers" : [ ]
+}, {
+  "title" : "Qwen-SVG",
+  "description" : "Link: https://github.com/QwenLM/Qwen-SVG | Score: 291 | Comments: 49 | By: theanonymousone",
+  "url" : "https://news.ycombinator.com/item?id=50837516",
+  "answers" : [ ]
+}, {
+  "title" : "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "description" : "Link: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/ | Score: 103 | Comments: 11 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50838361",
+  "answers" : [ ]
+}, {
+  "title" : "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+  "description" : "Link: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ | Score: 690 | Comments: 427 | By: janee",
+  "url" : "https://news.ycombinator.com/item?id=50836021",
+  "answers" : [ ]
+}, {
+  "title" : "Raspberry Pi 5 sees suspend to RAM support",
+  "description" : "Link: https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/ | Score: 123 | Comments: 44 | By: ishikawa",
+  "url" : "https://news.ycombinator.com/item?id=50798046",
+  "answers" : [ ]
+}, {
+  "title" : "Wonder where generic drug names come from? Two women in Chicago, that's where",
+  "description" : "Link: https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html | Score: 88 | Comments: 30 | By: mooreds",
+  "url" : "https://news.ycombinator.com/item?id=50821619",
+  "answers" : [ ]
+}, {
+  "title" : "Programming Vehicles in Games",
+  "description" : "Link: https://wassimulator.com/blog/programming-vehicles-in-games | Score: 97 | Comments: 21 | By: sph",
+  "url" : "https://news.ycombinator.com/item?id=50837498",
+  "answers" : [ ]
+}, {
+  "title" : "Run iOS 27 as an App on Android",
+  "description" : "Link: https://github.com/tiann/iDroid | Score: 421 | Comments: 140 | By: jeswin",
+  "url" : "https://news.ycombinator.com/item?id=50833569",
+  "answers" : [ ]
+}, {
+  "title" : "C# NATS: C# AI and distributed computing",
+  "description" : "Link: https://github.com/nats-io/nats.net | Score: 25 | Comments: 8 | By: northlondoner",
+  "url" : "https://news.ycombinator.com/item?id=50797314",
+  "answers" : [ ]
+}, {
+  "title" : "Apple tests locking iPhone apps over missed device payments",
+  "description" : "Link: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ | Score: 179 | Comments: 140 | By: walterbell",
+  "url" : "https://news.ycombinator.com/item?id=50835942",
+  "answers" : [ ]
+}, {
+  "title" : "The internet needs new locks. Don't let NSA pick them",
+  "description" : "Link: https://soghoian.net/blog/internet-needs-new-locks/ | Score: 1237 | Comments: 498 | By: charlieok",
+  "url" : "https://news.ycombinator.com/item?id=50826306",
+  "answers" : [ ]
+}, {
+  "title" : "Vevo Is Ending Operations, but the Music Videos Will Remain",
+  "description" : "Link: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ | Score: 187 | Comments: 92 | By: toomuchtodo",
+  "url" : "https://news.ycombinator.com/item?id=50817238",
+  "answers" : [ ]
+}, {
+  "title" : "Unpatched Critical Vulnerabilities in Orjson",
+  "description" : "Link: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/ | Score: 92 | Comments: 13 | By: ingve",
+  "url" : "https://news.ycombinator.com/item?id=50837317",
+  "answers" : [ ]
+}, {
+  "title" : "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+  "description" : "Link: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/ | Score: 57 | Comments: 8 | By: geox",
+  "url" : "https://news.ycombinator.com/item?id=50838714",
+  "answers" : [ ]
+}, {
+  "title" : "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+  "description" : "Link: https://blog.bosscher.ch/posts/linux_memory_hierarchy/ | Score: 264 | Comments: 82 | By: LaurensBER",
+  "url" : "https://news.ycombinator.com/item?id=50807851",
+  "answers" : [ ]
+}, {
+  "title" : "Why Postgres synchronous replication doesn't have to cost 3x",
+  "description" : "Link: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x | Score: 71 | Comments: 12 | By: tee-es-gee",
+  "url" : "https://news.ycombinator.com/item?id=50835970",
+  "answers" : [ ]
+}, {
+  "title" : "Beyond Booleans (2025)",
+  "description" : "Link: https://overreacted.io/beyond-booleans/ | Score: 4 | Comments: 1 | By: burntcaramel",
+  "url" : "https://news.ycombinator.com/item?id=50803339",
+  "answers" : [ ]
+}, {
+  "title" : "The x86-64 levels do not match the hardware",
+  "description" : "Link: https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/ | Score: 10 | Comments: 3 | By: zdw",
+  "url" : "https://news.ycombinator.com/item?id=50831660",
+  "answers" : [ ]
+}, {
+  "title" : "Olo – A whole desktop for Linux, in the spirit of BeOS",
+  "description" : "Link: https://olo-desktop.com/ | Score: 528 | Comments: 257 | By: akka47",
+  "url" : "https://news.ycombinator.com/item?id=50829167",
+  "answers" : [ ]
+}, {
+  "title" : "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+  "description" : "Link: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/ | Score: 133 | Comments: 49 | By: romania1",
+  "url" : "https://news.ycombinator.com/item?id=50835309",
+  "answers" : [ ]
+}, {
+  "title" : "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+  "description" : "Link: https://www.fortiguard.com/psirt/FG-IR-26-290 | Score: 210 | Comments: 47 | By: wondersky",
+  "url" : "https://news.ycombinator.com/item?id=50831882",
+  "answers" : [ ]
+}, {
+  "title" : "Learning differential equations from noisy time series on CPU in O(1) memory",
+  "description" : "Link: https://causisresearch.com/notes/odes-in-constant-memory/ | Score: 69 | Comments: 5 | By: notinvariant",
+  "url" : "https://news.ycombinator.com/item?id=50793339",
+  "answers" : [ ]
+}, {
+  "title" : "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+  "description" : "Link: https://github.com/facebookresearch/universal-brain | Score: 299 | Comments: 185 | By: wondersky",
+  "url" : "https://news.ycombinator.com/item?id=50832741",
+  "answers" : [ ]
+}, {
+  "title" : "Toaster – Turns whatever’s playing into live Strudel code",
+  "description" : "Link: https://toaster.locust.lol | Score: 141 | Comments: 24 | By: Aryon111",
+  "url" : "https://news.ycombinator.com/item?id=50804005",
+  "answers" : [ ]
+}, {
+  "title" : "How to Cite a Fried Egg",
+  "description" : "Link: https://joinreboot.org/p/how-to-cite-a-fried-egg | Score: 33 | Comments: 3 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=50812380",
+  "answers" : [ ]
+}, {
+  "title" : ".NET Framework flaw lets unauthenticated attackers run code",
+  "description" : "Link: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce | Score: 311 | Comments: 117 | By: testemailfordg2",
+  "url" : "https://news.ycombinator.com/item?id=50828804",
+  "answers" : [ ]
+}, {
+  "title" : "A better description of LSM trees",
+  "description" : "Link: https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/ | Score: 78 | Comments: 3 | By: aray07",
+  "url" : "https://news.ycombinator.com/item?id=50799357",
+  "answers" : [ ]
+}, {
+  "title" : "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+  "description" : "Link: https://github.com/apple-aiml-research/ml-simplefold | Score: 63 | Comments: 0 | By: ai2l",
+  "url" : "https://news.ycombinator.com/item?id=50834275",
+  "answers" : [ ]
+}, {
+  "title" : "Theta – A foundation model trained on neural network weights directly",
+  "description" : "Link: https://weightspacelabs.ai/theta/ | Score: 585 | Comments: 188 | By: goatley",
+  "url" : "https://news.ycombinator.com/item?id=50823377",
+  "answers" : [ ]
+} ]
