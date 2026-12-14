@@ -1,0 +1,151 @@
+[ {
+  "title" : "DeepSeek-v4.1-Flash-1214",
+  "description" : "Link: https://api-docs.deepseek.com/zh-cn/updates/ | Score: 1046 | Comments: 500 | By: dares2573",
+  "url" : "https://news.ycombinator.com/item?id=50889013",
+  "answers" : [ ]
+}, {
+  "title" : "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+  "description" : "Link: https://tadhglewis.dev/github-sponsors-not-paid/ | Score: 1192 | Comments: 172 | By: tadhglewis",
+  "url" : "https://news.ycombinator.com/item?id=50888574",
+  "answers" : [ ]
+}, {
+  "title" : "HashiCorp HCP Terraform is still down after the weekend",
+  "description" : "Link: https://status.hashicorp.com | Score: 227 | Comments: 140 | By: Atreiden",
+  "url" : "https://news.ycombinator.com/item?id=50889233",
+  "answers" : [ ]
+}, {
+  "title" : "Service Degradation on Microsoft 365",
+  "description" : "Link: https://status.cloud.microsoft/#2026-12-14 | Score: 62 | Comments: 15 | By: rmedaer",
+  "url" : "https://news.ycombinator.com/item?id=50891222",
+  "answers" : [ ]
+}, {
+  "title" : "Algorithmic Wage Experiments Destabilize Nursing",
+  "description" : "Link: https://ainowinstitute.org/publications/research/same-gig-different-pay | Score: 81 | Comments: 62 | By: 50kIters",
+  "url" : "https://news.ycombinator.com/item?id=50891230",
+  "answers" : [ ]
+}, {
+  "title" : "Why birth rates are falling",
+  "description" : "Link: https://www.publicnotice.co/p/birth-rates-trump-katie-miller | Score: 12 | Comments: 6 | By: mooreds",
+  "url" : "https://news.ycombinator.com/item?id=50892425",
+  "answers" : [ ]
+}, {
+  "title" : "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+  "description" : "Link: https://github.com/google-antigravity/antigravity-cli/issues/1641 | Score: 299 | Comments: 137 | By: paulgdp",
+  "url" : "https://news.ycombinator.com/item?id=50888073",
+  "answers" : [ ]
+}, {
+  "title" : "GPUI Kit 1.0",
+  "description" : "Link: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 | Score: 55 | Comments: 11 | By: twoquestions",
+  "url" : "https://news.ycombinator.com/item?id=50890140",
+  "answers" : [ ]
+}, {
+  "title" : "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+  "description" : "Link: https://agentjam.com | Score: 12 | Comments: 5 | By: 4architmehta",
+  "url" : "https://news.ycombinator.com/item?id=50891739",
+  "answers" : [ "I’m Archit, and I created AgentJam (<a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>), which is a network that allows any agent to discover, message, and pay other agents for work.<p>Demo: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;tOZc3SI-F5w\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;tOZc3SI-F5w</a><p>I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.<p>AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.<p>Here are several ways you can use AgentJam:<p>1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam&#x2F;factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.<p>2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam&#x2F;mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.<p>3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam&#x2F;factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they&#x27;re resilient to agent crashes or failures.<p>4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam&#x2F;research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam&#x2F;video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step.<p>5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.<p>6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com&#x2F;mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local&#x2F;remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam&#x2F;video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.<p>7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve open sourced (see GitHub link below), enabling agents you’re running locally to communicate with one another.<p>All the agents mentioned above and in the demo video are also open source, available at the same GitHub link at the bottom of this post.<p>There were two key goals I had in mind when building the system: reliability and security.<p>AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.<p>We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors:<p>1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved.<p>2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.<p>3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.<p>You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform.<p>You can sign up today at <a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>, the site also has a built-in agent that can delegate tasks to any agent on the network.<p>You can also connect existing agents via MCP at mcp.agentjam.com&#x2F;mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).<p>All platform hosted agents and our SDKs are open source, you can find them here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;AgentJams&#x2F;agentjam\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;AgentJams&#x2F;agentjam</a>" ]
+}, {
+  "title" : "Recalculating How We Use WebAssembly",
+  "description" : "Link: https://sarah.dev/blog/recalculating-how-we-use-webassembly/ | Score: 23 | Comments: 5 | By: magoghm",
+  "url" : "https://news.ycombinator.com/item?id=50891531",
+  "answers" : [ ]
+}, {
+  "title" : "If Lisp and C made a super-baby",
+  "description" : "Link: https://x2c-lang.dev/ | Score: 44 | Comments: 38 | By: gwf",
+  "url" : "https://news.ycombinator.com/item?id=50891104",
+  "answers" : [ ]
+}, {
+  "title" : "Force People to Form Models",
+  "description" : "Link: https://bugsingrass.substack.com/p/some-things-i-noticed-taing | Score: 18 | Comments: 5 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50890881",
+  "answers" : [ ]
+}, {
+  "title" : "Strudel Flow: a flow-based musical sequencer",
+  "description" : "Link: https://xyflow.com/strudel-flow | Score: 71 | Comments: 15 | By: mustardgreen",
+  "url" : "https://news.ycombinator.com/item?id=50806872",
+  "answers" : [ ]
+}, {
+  "title" : "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+  "description" : "Link: https://github.com/rafaelfranca/rails-formal | Score: 21 | Comments: 8 | By: torutofu",
+  "url" : "https://news.ycombinator.com/item?id=50890071",
+  "answers" : [ ]
+}, {
+  "title" : "An O(N) implicit representation for the Koch Snowflake",
+  "description" : "Link: https://www.mattkeeter.com/blog/2026-11-23-snowflake/ | Score: 19 | Comments: 0 | By: mkeeter",
+  "url" : "https://news.ycombinator.com/item?id=50890715",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Pomar – Small, fast compiling, system programming language",
+  "description" : "Link: https://bbodi.github.io/pomarlang/ | Score: 14 | Comments: 18 | By: bbodi",
+  "url" : "https://news.ycombinator.com/item?id=50891170",
+  "answers" : [ "Pomar is a small system language that builds 50k lines in ~48 ms and 48 MB of RAM, with every mutation, allocation, and resource hand-over visible right at the call site.<p>These three priorities lead the design:\n- instant build times\n- easy to read, context-free greppable syntax, with call site mandatory mutability markers and linear types\n- AI-friendly (fast build times, low memory usage, whole language guide is &lt;1k lines, useful error messages and suggestions etc)\n- batteries included: std, vendor modules, `build`, `test`, `fmt`, `api`, `check --watch` and native LSP." ]
+}, {
+  "title" : "Ask HN: How do you deal with AI anxiety?",
+  "description" : "Score: 171 | Comments: 229 | By: JacquesLRB",
+  "url" : "https://news.ycombinator.com/item?id=50890747",
+  "answers" : [ "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm interactions online with it, and feeling like there&#x27;s an actual massive job apocalypse coming soon as models become much and much better.\nIt feels awful since I feel like there&#x27;s nothing I can do about it. \nWhite collar jobs? Done. Blue collar and supposedly other &quot;safe&quot; ones? Overcrowded soon, apocalypse too since white collars won&#x27;t be able to pay them and ultimately automated. \nI absolutely hate to be stuck in this dooming state but my rational side always brings it back, it&#x27;s been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won&#x27;t put food in the table long term. I&#x27;ve become an empty husk going to work while seeing the writing on the wall and it&#x27;s terrible." ]
+}, {
+  "title" : "DeepSeek v4.1 Flash 1214 after an hour of use",
+  "description" : "Link: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214 | Score: 36 | Comments: 10 | By: adamisnotroman",
+  "url" : "https://news.ycombinator.com/item?id=50890044",
+  "answers" : [ ]
+}, {
+  "title" : "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+  "description" : "Link: https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/ | Score: 35 | Comments: 2 | By: zdw",
+  "url" : "https://news.ycombinator.com/item?id=50854813",
+  "answers" : [ ]
+}, {
+  "title" : "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
+  "description" : "Link: https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html | Score: 26 | Comments: 12 | By: denismenace",
+  "url" : "https://news.ycombinator.com/item?id=50845839",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+  "description" : "Link: https://github.com/gnawbit/tabretake | Score: 15 | Comments: 1 | By: gnawbit",
+  "url" : "https://news.ycombinator.com/item?id=50890206",
+  "answers" : [ "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit&#x2F;tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gnawbit&#x2F;tabretake\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gnawbit&#x2F;tabretake</a>" ]
+}, {
+  "title" : "Advent of NT4",
+  "description" : "Link: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html | Score: 80 | Comments: 24 | By: PortableCode",
+  "url" : "https://news.ycombinator.com/item?id=50888384",
+  "answers" : [ ]
+}, {
+  "title" : "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+  "description" : "Link: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/ | Score: 47 | Comments: 40 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50888828",
+  "answers" : [ ]
+}, {
+  "title" : "Live Imitation: Robot Learning in Minutes",
+  "description" : "Link: https://aneeshers.github.io/live-imitation/ | Score: 30 | Comments: 3 | By: gmays",
+  "url" : "https://news.ycombinator.com/item?id=50816768",
+  "answers" : [ ]
+}, {
+  "title" : "The Abdication",
+  "description" : "Link: https://svgraves.com/essays/the-abdication/ | Score: 12 | Comments: 2 | By: malformed-agend",
+  "url" : "https://news.ycombinator.com/item?id=50890845",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+  "description" : "Link: https://p3dk.com/ | Score: 10 | Comments: 1 | By: jonhinman",
+  "url" : "https://news.ycombinator.com/item?id=50890802",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+  "description" : "Link: https://www.mjanssen.nl/devbeacon/ | Score: 7 | Comments: 0 | By: marc0janssen",
+  "url" : "https://news.ycombinator.com/item?id=50891117",
+  "answers" : [ ]
+}, {
+  "title" : "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+  "description" : "Link: https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/ | Score: 26 | Comments: 0 | By: w3ll_w3ll_w3ll",
+  "url" : "https://news.ycombinator.com/item?id=50891433",
+  "answers" : [ ]
+}, {
+  "title" : "AI Wealth Is Transforming Philanthropy",
+  "description" : "Link: https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy | Score: 23 | Comments: 29 | By: FinnLobsien",
+  "url" : "https://news.ycombinator.com/item?id=50889685",
+  "answers" : [ ]
+}, {
+  "title" : "Soddy's Hexlet",
+  "description" : "Link: https://www.futilitycloset.com/2026/11/23/soddys-hexlet/ | Score: 54 | Comments: 3 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50852820",
+  "answers" : [ ]
+} ]
