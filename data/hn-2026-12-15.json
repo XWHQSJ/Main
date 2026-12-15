@@ -1,0 +1,151 @@
+[ {
+  "title" : "Researcher releases iOS zero-day after no response from Apple",
+  "description" : "Link: https://github.com/lostfnm/hotd0g | Score: 1229 | Comments: 572 | By: edent",
+  "url" : "https://news.ycombinator.com/item?id=50906571",
+  "answers" : [ ]
+}, {
+  "title" : "OpenPilot 1.0",
+  "description" : "Link: https://blog.comma.ai/openpilot1.0/ | Score: 208 | Comments: 56 | By: aghuang",
+  "url" : "https://news.ycombinator.com/item?id=50909348",
+  "answers" : [ ]
+}, {
+  "title" : "Fibmalloc, the new fastest general-purpose memory allocator",
+  "description" : "Link: https://github.com/rfgplk/fibmalloc | Score: 97 | Comments: 25 | By: rfgplk",
+  "url" : "https://news.ycombinator.com/item?id=50907779",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: How do I stop getting dumber",
+  "description" : "Score: 401 | Comments: 308 | By: akapadia4",
+  "url" : "https://news.ycombinator.com/item?id=50906074",
+  "answers" : [ "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information" ]
+}, {
+  "title" : "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "description" : "Link: https://jo3-l.dev/posts/chonky-sdk/ | Score: 113 | Comments: 48 | By: jo3_l",
+  "url" : "https://news.ycombinator.com/item?id=50906767",
+  "answers" : [ ]
+}, {
+  "title" : "Go Contributions in the LLM Era",
+  "description" : "Link: https://go.dev/blog/llm-era | Score: 205 | Comments: 43 | By: technics256",
+  "url" : "https://news.ycombinator.com/item?id=50905666",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Dedalus Machines – Putting the E back in EC2",
+  "description" : "Score: 18 | Comments: 4 | By: windsor",
+  "url" : "https://news.ycombinator.com/item?id=50905886",
+  "answers" : [ "When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.<p>No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can&#x27;t even write a file outside &#x2F;tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There&#x27;s gotta be an easier way...<p>So I went back to EC2. A real computer, finally. But it&#x27;s a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum.<p>Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn&#x27;t. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go.<p>And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what&#x27;s actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can&#x27;t be Multi-AZ, which launched the same day. WTF!?<p>So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it&#x27;s not usable until TWO FUCKING MINUTES after I make the API call.<p>Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry.<p>What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is.<p>When I&#x27;m not using it, it should cost nothing. When I&#x27;m using it, especially for serious workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that&#x27;s still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification.<p>We&#x27;re in the cloud for cryin&#x27; out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic.<p>Surprisingly, this primitive I wanted didn&#x27;t exist. So I built it.<p>I&#x27;m calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it&#x27;s a real VM with its own kernel, root, Docker and &#x2F;dev&#x2F;kvm, so yes, DMs inside your DM.<p>Here&#x27;s how it works...<p>I took inspiration from the database folks and disaggregated the compute layer from the storage layer. This was actually non-trivial to realize, so I will save you the months of deep thinking.\nSun Micro used to say &quot;The network is the computer&quot; (Cloudflare owns that trademark now, lol). Actually, it turns out that the disk is the computer. Writes land in a local journal at local-disk speed before they get checkpointed off the host (WAL blocks over S3 pattern).<p>To make this all work, my team and I (invented and) use dedalusfs, a 100% POSIX-compliant filesystem backed by object storage with no disk underneath it at all. DMs run either dedalusfs or a plain block device (ext4, xfs, btrfs, APFS, your pick). The compute can come and go while your files stay put, safe and sound in S3’s 11 nines of durability. Btw, we learned the hard way not to use FUSE (if you use FUSE, I pray for you). Engineering all of this is a story for another day and deserves a separate post in its own right.<p>When a DM is idle, it goes to sleep and stops using CPU and RAM. When something pokes it, the DM will wake up in milliseconds with all of your files still there. Independent of disk size! This is because the disk isn&#x27;t welded to the box. In fact, this box can live in a different AZ, region, or even cloud, and can migrate to and from each. But that&#x27;s yet again another story for another day.<p>Because everything is separated, CPU, RAM and storage can all resize while the DM is running, without a reboot, with storage holding up to however much S3 will let me put in it (read: infinite). And if the host dies, the DM automatically comes back on a new host at its last committed filesystem state, which was safely stored in object storage.<p>Under the hood, the compute engine is powered by a real VM with its own kernel, root, Docker, Docker-in-Docker and &#x2F;dev&#x2F;kvm, so yes, you can run VMs inside your VM. Or, might I say, DMs inside your DM.<p>I got 99 problems, but the E ain&#x27;t one. Now my only problem is agents sliding into my DMs.<p>Take one for a spin at <a href=\"https:&#x2F;&#x2F;dedaluslabs.ai\">https:&#x2F;&#x2F;dedaluslabs.ai</a>. Docs at <a href=\"https:&#x2F;&#x2F;docs.dedaluslabs.ai\">https:&#x2F;&#x2F;docs.dedaluslabs.ai</a>.<p>Let me know what you think!" ]
+}, {
+  "title" : "Ask HN: Are you using your co-workers vibecoded tools?",
+  "description" : "Score: 101 | Comments: 90 | By: ex-aws-dude",
+  "url" : "https://news.ycombinator.com/item?id=50908326",
+  "answers" : [ "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools<p>Things to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;<p>But something I&#x27;ve noticed is that it seems like everyone is making tools but no one is using anyone else&#x27;s tools<p>Just wondering has anyone else noticed this? I&#x27;m not exactly sure why that is the case.<p>On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones." ]
+}, {
+  "title" : "ZRuby: A Ruby Implementation in Zig",
+  "description" : "Link: https://github.com/tenderlove/zruby | Score: 136 | Comments: 28 | By: ksec",
+  "url" : "https://news.ycombinator.com/item?id=50906148",
+  "answers" : [ ]
+}, {
+  "title" : "Pwned Rewind",
+  "description" : "Link: https://rewind.haveibeenpwned.com/ | Score: 10 | Comments: 0 | By: weinzierl",
+  "url" : "https://news.ycombinator.com/item?id=50909809",
+  "answers" : [ ]
+}, {
+  "title" : "Sprites 2",
+  "description" : "Link: https://docs.fly.io/sprites/sprites-2/overview | Score: 75 | Comments: 35 | By: tosh",
+  "url" : "https://news.ycombinator.com/item?id=50906969",
+  "answers" : [ ]
+}, {
+  "title" : "Principles of Loop Engineering",
+  "description" : "Link: https://jonathannen.com/principles-of-loop-engineering/ | Score: 461 | Comments: 308 | By: goatley",
+  "url" : "https://news.ycombinator.com/item?id=50903585",
+  "answers" : [ ]
+}, {
+  "title" : "I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin",
+  "description" : "Link: https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/ | Score: 29 | Comments: 4 | By: garyrob",
+  "url" : "https://news.ycombinator.com/item?id=50877143",
+  "answers" : [ ]
+}, {
+  "title" : "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+  "description" : "Link: https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly | Score: 17 | Comments: 5 | By: tokepi",
+  "url" : "https://news.ycombinator.com/item?id=50865383",
+  "answers" : [ ]
+}, {
+  "title" : "Windows testing 2 new sub system NtBasic and TrustedApp",
+  "description" : "Link: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/ | Score: 30 | Comments: 20 | By: unknownhad",
+  "url" : "https://news.ycombinator.com/item?id=50907564",
+  "answers" : [ ]
+}, {
+  "title" : "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+  "description" : "Link: https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html | Score: 115 | Comments: 83 | By: bookofjoe",
+  "url" : "https://news.ycombinator.com/item?id=50872035",
+  "answers" : [ ]
+}, {
+  "title" : "This Weight Does Not Spark Joy",
+  "description" : "Link: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ | Score: 88 | Comments: 12 | By: hasheddan",
+  "url" : "https://news.ycombinator.com/item?id=50905672",
+  "answers" : [ ]
+}, {
+  "title" : "SoundSource 6.3 and New macOS Permissions",
+  "description" : "Link: https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/ | Score: 39 | Comments: 28 | By: leonaves",
+  "url" : "https://news.ycombinator.com/item?id=50870561",
+  "answers" : [ ]
+}, {
+  "title" : "Lyria 4: Evolving music generation into co-production",
+  "description" : "Link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ | Score: 23 | Comments: 14 | By: aanet",
+  "url" : "https://news.ycombinator.com/item?id=50908817",
+  "answers" : [ ]
+}, {
+  "title" : "Beal's Conjecture has been solved by OpenAI [pdf]",
+  "description" : "Link: https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf | Score: 65 | Comments: 22 | By: danielmillward",
+  "url" : "https://news.ycombinator.com/item?id=50905945",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Ocelot – Compiled programming language for modelling programs with FSP",
+  "description" : "Link: https://github.com/ocelotlang/ocelot | Score: 3 | Comments: 0 | By: tiggerlicious",
+  "url" : "https://news.ycombinator.com/item?id=50910147",
+  "answers" : [ ]
+}, {
+  "title" : "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+  "description" : "Link: https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4 | Score: 157 | Comments: 54 | By: 1659447091",
+  "url" : "https://news.ycombinator.com/item?id=50870037",
+  "answers" : [ ]
+}, {
+  "title" : "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "description" : "Link: https://arxiv.org/abs/2612.19018 | Score: 37 | Comments: 3 | By: donk8r",
+  "url" : "https://news.ycombinator.com/item?id=50906326",
+  "answers" : [ ]
+}, {
+  "title" : "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+  "description" : "Link: https://kybersql.com/whitepaper | Score: 36 | Comments: 9 | By: colinmcd",
+  "url" : "https://news.ycombinator.com/item?id=50907117",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+  "description" : "Link: https://threedollarqrcode.com/qr-print-lab/ | Score: 38 | Comments: 6 | By: Ingineer008",
+  "url" : "https://news.ycombinator.com/item?id=50867706",
+  "answers" : [ "I built a tool for &quot;stress-testing&quot; QR codes. You upload a QR code and it runs 112 simulated tests across 7 stress conditions (blur, glare, darkness, perspective distortion, folds, scratches, and obstruction.)<p>As an engineer, what I found particularly interesting was how the two decoders jsQR and ZXing vary when given the same image. In one test jsQR passed 44 of 112 simulations while ZXing passed 33. They disagreed on 11 identical images (9.8%).<p>The tool is free, No account needed and everything runs in your browser.<p>I&#x27;d be interested in hearing how others would improve the simulation methodology." ]
+}, {
+  "title" : "ChatGPT: Chat, Work and Codex now share usage limits",
+  "description" : "Link: https://help.openai.com/en/articles/6825453-chatgpt-release-notes | Score: 110 | Comments: 74 | By: polyrand",
+  "url" : "https://news.ycombinator.com/item?id=50906936",
+  "answers" : [ ]
+}, {
+  "title" : "Polish Diacritics: How To?",
+  "description" : "Link: https://www.twardoch.com/download/polishhowto/index.html | Score: 117 | Comments: 72 | By: pndy",
+  "url" : "https://news.ycombinator.com/item?id=50887502",
+  "answers" : [ ]
+}, {
+  "title" : "A Public Acme CA That Signs with ML-DSA – Smallstep",
+  "description" : "Link: https://pqc.step.toys/ | Score: 21 | Comments: 5 | By: rcrowley",
+  "url" : "https://news.ycombinator.com/item?id=50909648",
+  "answers" : [ ]
+}, {
+  "title" : "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+  "description" : "Link: https://www.admin.ch/en/newnsb/zxLuwCDmpUy5 | Score: 67 | Comments: 9 | By: andsoitis",
+  "url" : "https://news.ycombinator.com/item?id=50866753",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+  "description" : "Link: https://github.com/cleett/amda | Score: 21 | Comments: 3 | By: cleett",
+  "url" : "https://news.ycombinator.com/item?id=50906026",
+  "answers" : [ ]
+} ]
