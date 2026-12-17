@@ -1,0 +1,151 @@
+[ {
+  "title" : "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "description" : "Score: 1287 | Comments: 519 | By: slopinthebag",
+  "url" : "https://news.ycombinator.com/item?id=50927980",
+  "answers" : [ "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href=\"https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-22-lawful-access-threatens-your-privacy-and-security&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-2...</a><p><a href=\"https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;</a>" ]
+}, {
+  "title" : "The end of Anna's Archive",
+  "description" : "Link: https://annas-archive.gl/ | Score: 2966 | Comments: 725 | By: jarboot",
+  "url" : "https://news.ycombinator.com/item?id=50924202",
+  "answers" : [ ]
+}, {
+  "title" : "Own Your Phone",
+  "description" : "Link: https://www.ownyourphone.org/ | Score: 1076 | Comments: 284 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=50925154",
+  "answers" : [ ]
+}, {
+  "title" : "Linux privilege escalation on every kernel from v4.20",
+  "description" : "Link: https://seclists.org/oss-sec/2026/q4/1214 | Score: 339 | Comments: 123 | By: MarcScott",
+  "url" : "https://news.ycombinator.com/item?id=50928210",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap</a>" ]
+}, {
+  "title" : "Windscribe Is Leaving Canada",
+  "description" : "Link: https://windscribe.com/blog/windscribe-is-leaving-canada/ | Score: 357 | Comments: 57 | By: sdko",
+  "url" : "https://news.ycombinator.com/item?id=50926931",
+  "answers" : [ ]
+}, {
+  "title" : "FreeBSD 15.2",
+  "description" : "Link: https://www.freebsd.org/releases/15.2R/relnotes/ | Score: 57 | Comments: 10 | By: kev009",
+  "url" : "https://news.ycombinator.com/item?id=50900902",
+  "answers" : [ ]
+}, {
+  "title" : "2027 is prime year",
+  "description" : "Link: https://community.wolfram.com/t/2027-is-prime-year/28811 | Score: 10 | Comments: 0 | By: antononcube",
+  "url" : "https://news.ycombinator.com/item?id=50877720",
+  "answers" : [ ]
+}, {
+  "title" : "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+  "description" : "Link: https://www.pgbouncer.org/changelog.html#pgbouncer-126x | Score: 152 | Comments: 26 | By: wondersky",
+  "url" : "https://news.ycombinator.com/item?id=50928992",
+  "answers" : [ ]
+}, {
+  "title" : "Typography of Neon Genesis Evangelion (2019)",
+  "description" : "Link: https://fontsinuse.com/uses/28760/neon-genesis-evangelion | Score: 27 | Comments: 0 | By: Ariarule",
+  "url" : "https://news.ycombinator.com/item?id=50866380",
+  "answers" : [ ]
+}, {
+  "title" : "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+  "description" : "Link: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ | Score: 430 | Comments: 123 | By: MrFinch",
+  "url" : "https://news.ycombinator.com/item?id=50924548",
+  "answers" : [ ]
+}, {
+  "title" : "Upcoming Critical PHP Security Release",
+  "description" : "Link: https://www.php.net/archive/2026.php | Score: 234 | Comments: 138 | By: xd",
+  "url" : "https://news.ycombinator.com/item?id=50925121",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: I'm 80 and built a wisdom playground with AI",
+  "description" : "Link: https://wisdomtable.ai/ | Score: 262 | Comments: 58 | By: pmandelstein",
+  "url" : "https://news.ycombinator.com/item?id=50927560",
+  "answers" : [ "Hi HN. I&#x27;m 80. Over a long life I&#x27;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#x27;s lineage. I&#x27;m not a programmer. I built this over a few months on my iPad, by talking it through with Claude.<p>The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice &quot;tell me more,&quot; or sum up the table: where the voices agree, where they differ, and one thing to carry with you.<p>The replies are imagined by AI from each person&#x27;s real teachings and way of speaking. They&#x27;re not quotes, and the site says so. I think of it as an invitation to go and read the real words.<p>Under the hood it&#x27;s one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It&#x27;s free; I cover the AI costs as a gift.<p>The few people I&#x27;ve shown it to have found it fun, and sometimes moving. I&#x27;d love to hear what you&#x27;d ask it, who&#x27;s missing from the table, and where it falls short." ]
+}, {
+  "title" : "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+  "description" : "Link: https://redis.io/blog/security-incident-redis-development-systems-122026/ | Score: 341 | Comments: 85 | By: wondersky",
+  "url" : "https://news.ycombinator.com/item?id=50923985",
+  "answers" : [ ]
+}, {
+  "title" : "Gemini Live 1 and Gemini Live Duplex 1",
+  "description" : "Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ | Score: 296 | Comments: 116 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50925298",
+  "answers" : [ ]
+}, {
+  "title" : "AI undermines decades of research on effective problem solving",
+  "description" : "Link: https://www.fast.ai/posts/2026-12-09-problem-finding/ | Score: 474 | Comments: 202 | By: eigenBasis",
+  "url" : "https://news.ycombinator.com/item?id=50921804",
+  "answers" : [ ]
+}, {
+  "title" : "Reflections on xkcd's “Internet Friends”",
+  "description" : "Link: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ | Score: 50 | Comments: 12 | By: standingpad",
+  "url" : "https://news.ycombinator.com/item?id=50931374",
+  "answers" : [ ]
+}, {
+  "title" : "Micron and Apple expand partnership with American-made memory",
+  "description" : "Link: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ | Score: 467 | Comments: 221 | By: frizlab",
+  "url" : "https://news.ycombinator.com/item?id=50920167",
+  "answers" : [ ]
+}, {
+  "title" : "A woman buried in France 23k years ago carried Siberian DNA",
+  "description" : "Link: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 | Score: 71 | Comments: 21 | By: zeristor",
+  "url" : "https://news.ycombinator.com/item?id=50929378",
+  "answers" : [ ]
+}, {
+  "title" : "Opensky – Open-source alternative to OpenAI Skydive",
+  "description" : "Link: https://github.com/saadkamal/opensky | Score: 499 | Comments: 122 | By: alfanick",
+  "url" : "https://news.ycombinator.com/item?id=50920909",
+  "answers" : [ ]
+}, {
+  "title" : "Pixel art for an incompetent artist",
+  "description" : "Link: https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/ | Score: 94 | Comments: 45 | By: lawn",
+  "url" : "https://news.ycombinator.com/item?id=50890124",
+  "answers" : [ ]
+}, {
+  "title" : "Allstate has been attacked almost continuously by AI tools",
+  "description" : "Link: https://www.allstate.com/serviceupdate | Score: 490 | Comments: 359 | By: deroe",
+  "url" : "https://news.ycombinator.com/item?id=50921788",
+  "answers" : [ ]
+}, {
+  "title" : "Muse Ember 1.1",
+  "description" : "Link: https://dev.meta.ai/models/muse-ember | Score: 179 | Comments: 79 | By: nthypes",
+  "url" : "https://news.ycombinator.com/item?id=50925648",
+  "answers" : [ ]
+}, {
+  "title" : "Xorg-Server 26.1.0",
+  "description" : "Link: https://lists.x.org/archives/xorg-announce/2026-December/003775.html | Score: 171 | Comments: 86 | By: marmight",
+  "url" : "https://news.ycombinator.com/item?id=50925118",
+  "answers" : [ ]
+}, {
+  "title" : "What's using all my System Data on iOS?",
+  "description" : "Link: https://sebastian.io/blog/tracking-ios-storage-system-data | Score: 190 | Comments: 62 | By: skimberk1",
+  "url" : "https://news.ycombinator.com/item?id=50921498",
+  "answers" : [ ]
+}, {
+  "title" : "Gemini Titanium",
+  "description" : "Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ | Score: 693 | Comments: 314 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50921547",
+  "answers" : [ ]
+}, {
+  "title" : "One of the largest crab aggregations ever recorded [video]",
+  "description" : "Link: https://www.youtube.com/watch?v=LrsSWNXLFyc | Score: 71 | Comments: 16 | By: neom",
+  "url" : "https://news.ycombinator.com/item?id=50867238",
+  "answers" : [ ]
+}, {
+  "title" : "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+  "description" : "Link: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html | Score: 157 | Comments: 110 | By: throwway262515",
+  "url" : "https://news.ycombinator.com/item?id=50924467",
+  "answers" : [ ]
+}, {
+  "title" : "CU scientists discover first new land mammal from the US in 8 decades",
+  "description" : "Link: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades | Score: 70 | Comments: 7 | By: caminanteblanco",
+  "url" : "https://news.ycombinator.com/item?id=50927987",
+  "answers" : [ ]
+}, {
+  "title" : "Rilke in Spain and the Spirit World",
+  "description" : "Link: https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/ | Score: 34 | Comments: 1 | By: Letterui",
+  "url" : "https://news.ycombinator.com/item?id=50885457",
+  "answers" : [ ]
+}, {
+  "title" : "What Is Entropy? A Measure of Just How Little We Know",
+  "description" : "Link: https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/ | Score: 91 | Comments: 22 | By: yeetosaurusrex",
+  "url" : "https://news.ycombinator.com/item?id=50873899",
+  "answers" : [ ]
+} ]
