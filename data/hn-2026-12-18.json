@@ -1,0 +1,151 @@
+[ {
+  "title" : "The Hacker News community in your city",
+  "description" : "Link: https://meet.hn | Score: 207 | Comments: 51 | By: so-cal-schemer",
+  "url" : "https://news.ycombinator.com/item?id=50947153",
+  "answers" : [ "Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments)" ]
+}, {
+  "title" : "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "description" : "Link: https://github.com/jonathanmuller/NoModem | Score: 70 | Comments: 15 | By: goodburb",
+  "url" : "https://news.ycombinator.com/item?id=50947421",
+  "answers" : [ ]
+}, {
+  "title" : "Mistral 5 Nano and Flash",
+  "description" : "Link: https://mistral.ai/news/mistral-5/ | Score: 1246 | Comments: 332 | By: terramex",
+  "url" : "https://news.ycombinator.com/item?id=50940325",
+  "answers" : [ ]
+}, {
+  "title" : "Bill C-22's passage is a generational mistake",
+  "description" : "Link: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake | Score: 1447 | Comments: 397 | By: laurex",
+  "url" : "https://news.ycombinator.com/item?id=50936183",
+  "answers" : [ "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...</a><p>Related ongoing threads:<p><i>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980</a><p><i>Windscribe Is Leaving Canada</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931</a>" ]
+}, {
+  "title" : "Open-source ~30 MB Go alternative to OpenAI Skydive",
+  "description" : "Link: https://github.com/web-casa/divemakeup | Score: 48 | Comments: 20 | By: bigwhite",
+  "url" : "https://news.ycombinator.com/item?id=50947359",
+  "answers" : [ ]
+}, {
+  "title" : "Gmail \"Send as\" for third-party accounts is staying",
+  "description" : "Link: https://support.google.com/mail/answer/17101213?hl=en | Score: 247 | Comments: 101 | By: nreece",
+  "url" : "https://news.ycombinator.com/item?id=50931799",
+  "answers" : [ ]
+}, {
+  "title" : "Goodbye Electron: Native desktop and web on Rune",
+  "description" : "Link: https://opencode.ai/changelog/v2.6.0 | Score: 902 | Comments: 522 | By: wondersky",
+  "url" : "https://news.ycombinator.com/item?id=50936753",
+  "answers" : [ ]
+}, {
+  "title" : "Internet Friends",
+  "description" : "Link: https://xkcd.com/3338/ | Score: 2556 | Comments: 534 | By: bergie",
+  "url" : "https://news.ycombinator.com/item?id=50924121",
+  "answers" : [ "Related: <i>Reflections on xkcd&#x27;s “Internet Friends”</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374</a>" ]
+}, {
+  "title" : "Keycloak authentication bypass/account takeover vulnerability",
+  "description" : "Link: https://nvd.nist.gov/vuln/detail/cve-2026-127227 | Score: 347 | Comments: 101 | By: mahmoudimus",
+  "url" : "https://news.ycombinator.com/item?id=50942394",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>" ]
+}, {
+  "title" : "Formally Verifying Signal's Security at the Machine-Code Level",
+  "description" : "Link: https://arxiv.org/abs/2612.26424 | Score: 63 | Comments: 18 | By: matt_d",
+  "url" : "https://news.ycombinator.com/item?id=50946331",
+  "answers" : [ ]
+}, {
+  "title" : "Mathocalypse Tracker",
+  "description" : "Link: https://defensesindepth.bio/mathocalypse-tracker/ | Score: 131 | Comments: 93 | By: frozenseven",
+  "url" : "https://news.ycombinator.com/item?id=50945279",
+  "answers" : [ ]
+}, {
+  "title" : "1Password autofill leaked name, email and partial card numbers",
+  "description" : "Link: https://www.terra.security/blog/1leak-1password-autofill-leak | Score: 438 | Comments: 213 | By: mkmk",
+  "url" : "https://news.ycombinator.com/item?id=50939439",
+  "answers" : [ ]
+}, {
+  "title" : "Magnolia, a free post-quantum CA operated in Europe",
+  "description" : "Link: https://blog.magnolia-ca.eu/hello/ | Score: 269 | Comments: 39 | By: toomuchtodo",
+  "url" : "https://news.ycombinator.com/item?id=50942178",
+  "answers" : [ ]
+}, {
+  "title" : "Unshredding the Epstein Files",
+  "description" : "Link: https://thijs.net/posts/epstein-files-unshredded | Score: 601 | Comments: 226 | By: dvrp",
+  "url" : "https://news.ycombinator.com/item?id=50930817",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;jmail.world&#x2F;jshred\" rel=\"nofollow\">https:&#x2F;&#x2F;jmail.world&#x2F;jshred</a>" ]
+}, {
+  "title" : "Claude Conjectures",
+  "description" : "Link: https://www.anthropic.com/conjectures | Score: 565 | Comments: 333 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50938868",
+  "answers" : [ ]
+}, {
+  "title" : "My first hardware project in Shenzhen",
+  "description" : "Link: https://livingmechanisms.com/blog/piaf-in-shenzhen/ | Score: 30 | Comments: 3 | By: meixg",
+  "url" : "https://news.ycombinator.com/item?id=50946561",
+  "answers" : [ ]
+}, {
+  "title" : "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+  "description" : "Link: https://www.gr.inc/releases/relic | Score: 27 | Comments: 12 | By: Philpax",
+  "url" : "https://news.ycombinator.com/item?id=50946994",
+  "answers" : [ ]
+}, {
+  "title" : "GCC, Clang and Rust string sorting is quadratically slow",
+  "description" : "Link: https://github.com/tczajka/slow-sort | Score: 39 | Comments: 15 | By: madars",
+  "url" : "https://news.ycombinator.com/item?id=50946046",
+  "answers" : [ ]
+}, {
+  "title" : "UK House of Lords to be scrapped in Burnham's 10-year plan",
+  "description" : "Link: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt | Score: 342 | Comments: 361 | By: hcaz",
+  "url" : "https://news.ycombinator.com/item?id=50934614",
+  "answers" : [ ]
+}, {
+  "title" : "Π1: Expanding the Horizon of Physical Autonomy",
+  "description" : "Link: https://www.pi.website/blog/pi1 | Score: 94 | Comments: 27 | By: juxtaposicion",
+  "url" : "https://news.ycombinator.com/item?id=50945268",
+  "answers" : [ ]
+}, {
+  "title" : "Own Your Phone",
+  "description" : "Link: https://www.ownyourphone.org/ | Score: 1798 | Comments: 513 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=50925154",
+  "answers" : [ ]
+}, {
+  "title" : "BX3D Engine for NES",
+  "description" : "Link: https://www.bxfoundry.com/bx3d/ | Score: 177 | Comments: 27 | By: npongratz",
+  "url" : "https://news.ycombinator.com/item?id=50935913",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;benjedwards&#x2F;status&#x2F;2133306912720486587\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;benjedwards&#x2F;status&#x2F;2133306912720486587</a>" ]
+}, {
+  "title" : "Google Search now forcing login after 30 results",
+  "description" : "Link: https://www.seroundtable.com/google-search-login-30-results-42783.html | Score: 469 | Comments: 266 | By: ihuman",
+  "url" : "https://news.ycombinator.com/item?id=50928360",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Google disabled my company's billing mail out of the blue",
+  "description" : "Score: 690 | Comments: 271 | By: natezwe",
+  "url" : "https://news.ycombinator.com/item?id=50936177",
+  "answers" : [ "Hey,<p>Long time lurker here.<p>I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;t login because of the broken SMS loop so I can&#x27;t appeal. Called google one from my recovery email and it didn&#x27;t work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.<p>I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can&#x27;t cancel some very expensive subscription and can&#x27;t receive any bills per mail.<p>This account was subscribed to Gemini (google one or whatever they call it).<p>Words can&#x27;t describe in how difficult of a spot I&#x27;m now in. There are multiple accounts I can&#x27;t reach, with subscriptions that keep charging me, etc.<p>Does anyone have any advice? I&#x27;m honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X<p>Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?<p>Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness" ]
+}, {
+  "title" : "Evolving a Coding Font for Astigmatism",
+  "description" : "Link: https://healeycodes.com/evolving-a-coding-font-for-astigmatism | Score: 220 | Comments: 58 | By: evakhoury",
+  "url" : "https://news.ycombinator.com/item?id=50926093",
+  "answers" : [ ]
+}, {
+  "title" : "Mojo v1.3.0",
+  "description" : "Link: https://mojolang.org/releases/v1.3.0/ | Score: 139 | Comments: 48 | By: melodyogonna",
+  "url" : "https://news.ycombinator.com/item?id=50940786",
+  "answers" : [ ]
+}, {
+  "title" : "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+  "description" : "Link: https://www.workatastartup.com/jobs/131519 | Score: 1 | Comments: 0 | By: siamakfrey",
+  "url" : "https://news.ycombinator.com/item?id=50942629",
+  "answers" : [ ]
+}, {
+  "title" : "Superconductivity in high-pressure hydrides confirmed near the ice point",
+  "description" : "Link: https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides | Score: 130 | Comments: 98 | By: develatio",
+  "url" : "https://news.ycombinator.com/item?id=50927911",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;scientists-just-set-a-new-superconductivity-record&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;scientists-just-s...</a><p><a href=\"https:&#x2F;&#x2F;www.nature.com&#x2F;articles&#x2F;s41586-026-11367-w\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nature.com&#x2F;articles&#x2F;s41586-026-11367-w</a>" ]
+}, {
+  "title" : "Go 1.28 Release Candidate is released",
+  "description" : "Link: https://go.dev/doc/go1.28 | Score: 198 | Comments: 78 | By: typical182",
+  "url" : "https://news.ycombinator.com/item?id=50938897",
+  "answers" : [ ]
+}, {
+  "title" : "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+  "description" : "Link: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp | Score: 239 | Comments: 104 | By: petecooper",
+  "url" : "https://news.ycombinator.com/item?id=50936130",
+  "answers" : [ ]
+} ]
