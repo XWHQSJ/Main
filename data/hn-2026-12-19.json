@@ -1,0 +1,151 @@
+[ {
+  "title" : "Expanding our safeguards on AI research",
+  "description" : "Link: https://www.anthropic.com/news/expanding-safeguards-ai-research | Score: 431 | Comments: 411 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50960304",
+  "answers" : [ ]
+}, {
+  "title" : "42% of websites that accepted \"Reject all\" still loaded trackers",
+  "description" : "Link: https://opendingo.com/research/2026-11-popular-websites | Score: 68 | Comments: 20 | By: ravipatib",
+  "url" : "https://news.ycombinator.com/item?id=50961743",
+  "answers" : [ ]
+}, {
+  "title" : "Anna's Archive Torrent Swarm Triage",
+  "description" : "Link: https://project-elyx.github.io/ATor/ | Score: 1041 | Comments: 303 | By: rendx",
+  "url" : "https://news.ycombinator.com/item?id=50955002",
+  "answers" : [ ]
+}, {
+  "title" : "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+  "description" : "Link: https://weirdware.io/aurora/cyberpunk-performance.html | Score: 175 | Comments: 92 | By: cwaffles",
+  "url" : "https://news.ycombinator.com/item?id=50960211",
+  "answers" : [ ]
+}, {
+  "title" : "Muse Glimmer 1.5",
+  "description" : "Link: https://dev.meta.ai/models/muse-glimmer | Score: 470 | Comments: 147 | By: giancarlostoro",
+  "url" : "https://news.ycombinator.com/item?id=50957517",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>" ]
+}, {
+  "title" : "Ask HN: How can one help improve open models?",
+  "description" : "Score: 160 | Comments: 47 | By: qwertyforce",
+  "url" : "https://news.ycombinator.com/item?id=50960937",
+  "answers" : [ "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?" ]
+}, {
+  "title" : "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+  "description" : "Link: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key | Score: 241 | Comments: 96 | By: MadrasThorn",
+  "url" : "https://news.ycombinator.com/item?id=50957204",
+  "answers" : [ ]
+}, {
+  "title" : "New versions of CockroachDB are going to be closed source",
+  "description" : "Link: https://www.cockroachlabs.com/blog/source-code-protection/ | Score: 315 | Comments: 196 | By: aghuang",
+  "url" : "https://news.ycombinator.com/item?id=50957123",
+  "answers" : [ ]
+}, {
+  "title" : "1970s Houseplants",
+  "description" : "Link: https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html | Score: 56 | Comments: 17 | By: techteach00",
+  "url" : "https://news.ycombinator.com/item?id=50914222",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "description" : "Link: https://github.com/V3sr/chonk.cpp | Score: 276 | Comments: 86 | By: V3sr",
+  "url" : "https://news.ycombinator.com/item?id=50956530",
+  "answers" : [ ]
+}, {
+  "title" : "Three bugs in Anthropic's verified Rattle parser",
+  "description" : "Link: https://modulovalue.com/blog/bugs-in-a-verified-parser/ | Score: 426 | Comments: 101 | By: modulovalue",
+  "url" : "https://news.ycombinator.com/item?id=50958822",
+  "answers" : [ ]
+}, {
+  "title" : "Gitlab.com now supports post-quantum SSH keys",
+  "description" : "Link: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ | Score: 27 | Comments: 1 | By: kuahyeow",
+  "url" : "https://news.ycombinator.com/item?id=50961089",
+  "answers" : [ ]
+}, {
+  "title" : "Bongo Cat",
+  "description" : "Link: https://bongo.cat/ | Score: 250 | Comments: 41 | By: colejohnson66",
+  "url" : "https://news.ycombinator.com/item?id=50956647",
+  "answers" : [ ]
+}, {
+  "title" : "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+  "description" : "Link: https://github.com/emberian/swarmholler | Score: 276 | Comments: 19 | By: rendx",
+  "url" : "https://news.ycombinator.com/item?id=50954980",
+  "answers" : [ "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.&quot;</i>" ]
+}, {
+  "title" : "Ultrasonic Investigations in Shopping Centres (2024)",
+  "description" : "Link: https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html | Score: 59 | Comments: 13 | By: _Microft",
+  "url" : "https://news.ycombinator.com/item?id=50915620",
+  "answers" : [ ]
+}, {
+  "title" : "Paper Simulation for Robotics",
+  "description" : "Link: https://github.com/leanmcp/papersolver | Score: 18 | Comments: 1 | By: dheerajmp",
+  "url" : "https://news.ycombinator.com/item?id=50913514",
+  "answers" : [ ]
+}, {
+  "title" : "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+  "description" : "Link: https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/ | Score: 14 | Comments: 7 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=50924182",
+  "answers" : [ ]
+}, {
+  "title" : "Make More Grayspaces",
+  "description" : "Link: https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces | Score: 7 | Comments: 1 | By: leodavi",
+  "url" : "https://news.ycombinator.com/item?id=50909299",
+  "answers" : [ ]
+}, {
+  "title" : "GPT‑Live‑1.2 with full-duplex video",
+  "description" : "Link: https://openai.com/index/introducing-gpt-live-1-2/ | Score: 428 | Comments: 195 | By: ilkkao",
+  "url" : "https://news.ycombinator.com/item?id=50953208",
+  "answers" : [ ]
+}, {
+  "title" : "Anthropic's Rattle Language",
+  "description" : "Link: https://github.com/anthropics/rattle | Score: 633 | Comments: 372 | By: guybedo",
+  "url" : "https://news.ycombinator.com/item?id=50953345",
+  "answers" : [ ]
+}, {
+  "title" : "Pomona College, once a great academic institution, is now run by zombies",
+  "description" : "Link: https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/ | Score: 25 | Comments: 0 | By: barry-cotter",
+  "url" : "https://news.ycombinator.com/item?id=50960603",
+  "answers" : [ ]
+}, {
+  "title" : "Next-token prediction in 0.76 milliseconds on a single CPU core",
+  "description" : "Link: https://arxiv.org/abs/2612.28930 | Score: 79 | Comments: 3 | By: Betelbuddy",
+  "url" : "https://news.ycombinator.com/item?id=50958326",
+  "answers" : [ ]
+}, {
+  "title" : "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+  "description" : "Link: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ | Score: 202 | Comments: 40 | By: xnx",
+  "url" : "https://news.ycombinator.com/item?id=50952346",
+  "answers" : [ ]
+}, {
+  "title" : "The internet didn't get worse, you just got old",
+  "description" : "Link: https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/ | Score: 21 | Comments: 5 | By: Brajeshwar",
+  "url" : "https://news.ycombinator.com/item?id=50962090",
+  "answers" : [ ]
+}, {
+  "title" : "Gemini Helium",
+  "description" : "Link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ | Score: 663 | Comments: 551 | By: _hmj",
+  "url" : "https://news.ycombinator.com/item?id=50953587",
+  "answers" : [ ]
+}, {
+  "title" : "The Future of Libjpeg-Turbo",
+  "description" : "Link: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 | Score: 282 | Comments: 121 | By: Y-bar",
+  "url" : "https://news.ycombinator.com/item?id=50951802",
+  "answers" : [ ]
+}, {
+  "title" : "Computing an inverse modulo a power of two",
+  "description" : "Link: https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/ | Score: 48 | Comments: 12 | By: g0xA52A2A",
+  "url" : "https://news.ycombinator.com/item?id=50910889",
+  "answers" : [ ]
+}, {
+  "title" : "DAWG – Generating transformer layers from scratch (interactive paper)",
+  "description" : "Link: https://galatheus-labs.github.io/dawg/paper/tutorial.html | Score: 39 | Comments: 6 | By: eismcc",
+  "url" : "https://news.ycombinator.com/item?id=50921806",
+  "answers" : [ ]
+}, {
+  "title" : "Muse Video 2",
+  "description" : "Link: https://dev.meta.ai/models/muse-video | Score: 95 | Comments: 71 | By: handfuloflight",
+  "url" : "https://news.ycombinator.com/item?id=50960160",
+  "answers" : [ ]
+}, {
+  "title" : "GTA VI Now Playable at 30 FPS on Linux",
+  "description" : "Link: https://portwatch-vi.xyz/ | Score: 346 | Comments: 333 | By: notfried",
+  "url" : "https://news.ycombinator.com/item?id=50957790",
+  "answers" : [ ]
+} ]
