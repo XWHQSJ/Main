@@ -1,0 +1,151 @@
+[ {
+  "title" : "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "description" : "Link: https://compute.cheap/models/deepseek-v4-1-flash | Score: 276 | Comments: 115 | By: ethicsNotFound",
+  "url" : "https://news.ycombinator.com/item?id=50972876",
+  "answers" : [ ]
+}, {
+  "title" : "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "description" : "Score: 1358 | Comments: 431 | By: f6v",
+  "url" : "https://news.ycombinator.com/item?id=50968353",
+  "answers" : [ "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It&#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>&gt; Details: [bio]<p>There&#x27;s no reason to flag the work from the biosafety perspective, of course. I&#x27;m simply analyzing steady-state data from healthy donors. I&#x27;ve also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What&#x27;s surprising is that Fable 5.2 continues to work (for now).<p>There&#x27;s no moral of the story, I&#x27;ve got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my &quot;machine learning for biology&quot; code." ]
+}, {
+  "title" : "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "description" : "Link: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture | Score: 211 | Comments: 164 | By: aghuang",
+  "url" : "https://news.ycombinator.com/item?id=50972208",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...</a>" ]
+}, {
+  "title" : "Don't pay Claude API rates",
+  "description" : "Link: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html | Score: 685 | Comments: 314 | By: lukasschwab",
+  "url" : "https://news.ycombinator.com/item?id=50971112",
+  "answers" : [ ]
+}, {
+  "title" : "AMD's Venice SoC: Navigating the Data Canals",
+  "description" : "Link: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data | Score: 44 | Comments: 6 | By: zdw",
+  "url" : "https://news.ycombinator.com/item?id=50973175",
+  "answers" : [ ]
+}, {
+  "title" : "What code looks like when you're blind",
+  "description" : "Link: https://quin.fyi/posts/what-code-looks-like.html | Score: 325 | Comments: 40 | By: mwcampbell",
+  "url" : "https://news.ycombinator.com/item?id=50965110",
+  "answers" : [ ]
+}, {
+  "title" : "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+  "description" : "Link: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter | Score: 299 | Comments: 147 | By: thunderbong",
+  "url" : "https://news.ycombinator.com/item?id=50961166",
+  "answers" : [ ]
+}, {
+  "title" : "City Wikis could make the internet kinda fun again",
+  "description" : "Link: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again | Score: 253 | Comments: 82 | By: cookmeplox",
+  "url" : "https://news.ycombinator.com/item?id=50955613",
+  "answers" : [ ]
+}, {
+  "title" : "The reconstructed Simula 1986 standard is now available",
+  "description" : "Score: 5 | Comments: 0 | By: Rochus",
+  "url" : "https://news.ycombinator.com/item?id=50929628",
+  "answers" : [ "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.<p>As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contain the decision for the 1986 standard to become official, but also all corrections and additions to the 1985 draft. Only a fraction of those show up in the so far &quot;official&quot; document, thus my conclusion that it must be a draft.<p>With the 1986 minutes at hand, a complete version of the 1986 Simula standard could be reconstructed. This is interesting for compiler writers and people interested in the language.<p>Here is a PDF of this new edition: http:&#x2F;&#x2F;software.rochus-keller.ch&#x2F;simula-86-standard-critical-edition.pdf.<p>The LeanDoc source code is here: https:&#x2F;&#x2F;github.com&#x2F;rochus-keller&#x2F;Simula&#x2F;tree&#x2F;master&#x2F;documentation&#x2F;standard&#x2F;.<p>There is an introduction with information about the reconstruction and also annexes with the changes and the differences to other relevant versions." ]
+}, {
+  "title" : "Notes from atop the A.I. summit",
+  "description" : "Link: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm | Score: 249 | Comments: 146 | By: jashkenas",
+  "url" : "https://news.ycombinator.com/item?id=50951469",
+  "answers" : [ ]
+}, {
+  "title" : "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "description" : "Link: https://twitter.com/mark_k/status/2134189805395120497 | Score: 2306 | Comments: 781 | By: fauigerzigerk",
+  "url" : "https://news.ycombinator.com/item?id=50965083",
+  "answers" : [ "See also <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a>" ]
+}, {
+  "title" : "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+  "description" : "Link: https://github.com/gianklug/esp-dect | Score: 50 | Comments: 9 | By: coderion",
+  "url" : "https://news.ycombinator.com/item?id=50972864",
+  "answers" : [ ]
+}, {
+  "title" : "5k chariots: the largest chariot battle ever fought",
+  "description" : "Link: https://en.wikipedia.org/wiki/Battle_of_Kadesh | Score: 26 | Comments: 7 | By: redwood",
+  "url" : "https://news.ycombinator.com/item?id=50934922",
+  "answers" : [ ]
+}, {
+  "title" : "FLAME: Modified LAME MP3 encoder",
+  "description" : "Link: https://github.com/marcoarment/flame | Score: 172 | Comments: 71 | By: josephduffy",
+  "url" : "https://news.ycombinator.com/item?id=50945868",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057\" rel=\"nofollow\">https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057</a>" ]
+}, {
+  "title" : "Claudnt: A chatbot that refuses every request",
+  "description" : "Link: https://www.daniellitt.com/research-preview/ | Score: 255 | Comments: 47 | By: brian-bfz",
+  "url" : "https://news.ycombinator.com/item?id=50972693",
+  "answers" : [ ]
+}, {
+  "title" : "1Password to stop using Linux devices after fake job interview led to breach",
+  "description" : "Link: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 | Score: 340 | Comments: 310 | By: taubek",
+  "url" : "https://news.ycombinator.com/item?id=50965782",
+  "answers" : [ ]
+}, {
+  "title" : "Evan Czaplicki: Dragging SQL into the '90s [video]",
+  "description" : "Link: https://www.youtube.com/watch?v=O9XRIgwDbMw | Score: 20 | Comments: 0 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50918742",
+  "answers" : [ ]
+}, {
+  "title" : "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+  "description" : "Link: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html | Score: 94 | Comments: 8 | By: embedding-shape",
+  "url" : "https://news.ycombinator.com/item?id=50969462",
+  "answers" : [ ]
+}, {
+  "title" : "Brilliant computer chip Diné weaving",
+  "description" : "Link: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html | Score: 162 | Comments: 19 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=50967977",
+  "answers" : [ ]
+}, {
+  "title" : "MIT + NO CLAUDE License (MITNC-1.0)",
+  "description" : "Link: https://github.com/the-shop/mitnc | Score: 1839 | Comments: 438 | By: grej",
+  "url" : "https://news.ycombinator.com/item?id=50966598",
+  "answers" : [ ]
+}, {
+  "title" : "The idea was so cool I just had to try it",
+  "description" : "Link: https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/ | Score: 75 | Comments: 8 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=50935372",
+  "answers" : [ ]
+}, {
+  "title" : "The Icing Problem",
+  "description" : "Link: https://icinganalysis.github.io/the-icing-problem.html | Score: 5 | Comments: 0 | By: pombo",
+  "url" : "https://news.ycombinator.com/item?id=50938455",
+  "answers" : [ ]
+}, {
+  "title" : "Signal Desktop Retains Contact Info After You Delete a Chat",
+  "description" : "Link: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ | Score: 73 | Comments: 28 | By: dantyti",
+  "url" : "https://news.ycombinator.com/item?id=50969998",
+  "answers" : [ ]
+}, {
+  "title" : "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+  "description" : "Link: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133 | Score: 35 | Comments: 18 | By: bookofjoe",
+  "url" : "https://news.ycombinator.com/item?id=50958100",
+  "answers" : [ ]
+}, {
+  "title" : "What Were the Squinkies?",
+  "description" : "Link: https://bckomix.substack.com/p/what-were-the-squinkies | Score: 13 | Comments: 3 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=50955693",
+  "answers" : [ ]
+}, {
+  "title" : "ADHD Simulator",
+  "description" : "Link: https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html | Score: 251 | Comments: 145 | By: chakintosh",
+  "url" : "https://news.ycombinator.com/item?id=50918178",
+  "answers" : [ ]
+}, {
+  "title" : "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+  "description" : "Link: https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/ | Score: 38 | Comments: 4 | By: skiwithuge",
+  "url" : "https://news.ycombinator.com/item?id=50932803",
+  "answers" : [ ]
+}, {
+  "title" : "Fast Software Rendered 3D Graphics in an Interpreted Language",
+  "description" : "Link: https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/ | Score: 44 | Comments: 4 | By: matheusmoreira",
+  "url" : "https://news.ycombinator.com/item?id=50923027",
+  "answers" : [ ]
+}, {
+  "title" : "Tell HN: LinkedIn is resorting to fraud to sell premium",
+  "description" : "Score: 598 | Comments: 106 | By: neya",
+  "url" : "https://news.ycombinator.com/item?id=50968901",
+  "answers" : [ "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; services. This goes into a request queue that you can view.<p>Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.<p>However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren&#x27;t requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don&#x27;t opt in for their highest premium package (which I did) it won&#x27;t show you the list. I tried downgrading&#x2F;upgrading different plans and it didn&#x27;t change my requests list at all.<p>Finally someone on Reddit mentioned it&#x27;s the same old dating site tactic - Pretend to show you blurred faces of users that don&#x27;t exist to get you to upgrade.<p>I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.<p>So, I tried to open a support ticket. No response. I tried their chat support. It&#x27;s AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.\nFinally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium." ]
+}, {
+  "title" : "Digital Watercolors Postcards",
+  "description" : "Link: https://postcards.olup.me/windward-point | Score: 104 | Comments: 10 | By: olup",
+  "url" : "https://news.ycombinator.com/item?id=50958165",
+  "answers" : [ ]
+} ]
