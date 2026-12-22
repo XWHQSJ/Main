@@ -1,0 +1,151 @@
+[ {
+  "title" : "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "description" : "Link: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 | Score: 355 | Comments: 104 | By: hoodied",
+  "url" : "https://news.ycombinator.com/item?id=51002442",
+  "answers" : [ ]
+}, {
+  "title" : "\"I can't give you that tokenizer\"",
+  "description" : "Link: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 | Score: 1848 | Comments: 544 | By: ubutler",
+  "url" : "https://news.ycombinator.com/item?id=50999227",
+  "answers" : [ ]
+}, {
+  "title" : "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "description" : "Link: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ | Score: 549 | Comments: 208 | By: 0xbadcafebee",
+  "url" : "https://news.ycombinator.com/item?id=51000839",
+  "answers" : [ ]
+}, {
+  "title" : "Kimi K3.2 Flash",
+  "description" : "Link: https://www.kimi.ai/blog/kimi-k3-2-flash | Score: 514 | Comments: 105 | By: tocariimaa",
+  "url" : "https://news.ycombinator.com/item?id=51000756",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Where did you move to from Claude Code",
+  "description" : "Score: 105 | Comments: 51 | By: fnoef",
+  "url" : "https://news.ycombinator.com/item?id=51002896",
+  "answers" : [ "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!" ]
+}, {
+  "title" : "Opus 5.6 and Sonnet 5.6",
+  "description" : "Link: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 | Score: 1155 | Comments: 1263 | By: _hmj",
+  "url" : "https://news.ycombinator.com/item?id=50995718",
+  "answers" : [ "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a>" ]
+}, {
+  "title" : "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "description" : "Link: https://simonwillison.net/2026/Dec/21/claude-5-6/ | Score: 386 | Comments: 63 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50999634",
+  "answers" : [ ]
+}, {
+  "title" : "Upload your agent logs to accelerate open-source LLM research",
+  "description" : "Link: https://commontraces.org/ | Score: 684 | Comments: 242 | By: MonLiH",
+  "url" : "https://news.ycombinator.com/item?id=50996047",
+  "answers" : [ "See also <a href=\"https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces\" rel=\"nofollow\">https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces</a>" ]
+}, {
+  "title" : "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "description" : "Score: 335 | Comments: 55 | By: epsteingpt",
+  "url" : "https://news.ycombinator.com/item?id=51000903",
+  "answers" : [ "Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914<p>&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;" ]
+}, {
+  "title" : "ASML Statement on Match Act",
+  "description" : "Link: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act | Score: 10 | Comments: 3 | By: felipevb",
+  "url" : "https://news.ycombinator.com/item?id=51002999",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+  "description" : "Link: https://sparcero.com/apis/eu-uk-exchanges/ | Score: 120 | Comments: 14 | By: janmo",
+  "url" : "https://news.ycombinator.com/item?id=50987780",
+  "answers" : [ "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.\nUnder MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com&#x2F;dmd&#x2F;TurquoiseUKPost-TradeDocuments<p>The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files.<p>This API is intended to enable easier stock price and transaction recovery, including for dates back to September 2025.<p>ESMA, the European Securities and Markets Authority, confirmed to me that the data can be used and redistributed freely as long as no fee is charged for it. This is why the API is completely free. Gaining an indirect commercial benefit is allowed, so for example you can display the data or its derivatives freely on a website while generating revenue through ads or upsells." ]
+}, {
+  "title" : "Pi Roam",
+  "description" : "Link: https://pi.dev/roam | Score: 805 | Comments: 226 | By: warthog",
+  "url" : "https://news.ycombinator.com/item?id=50993391",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+  "description" : "Link: https://github.com/day50-dev/unrefuse | Score: 57 | Comments: 7 | By: kristopolous",
+  "url" : "https://news.ycombinator.com/item?id=51001491",
+  "answers" : [ ]
+}, {
+  "title" : "Google Antigravity on Android and iOS",
+  "description" : "Link: https://antigravity.google/blog/antigravity-mobile/ | Score: 471 | Comments: 152 | By: xnx",
+  "url" : "https://news.ycombinator.com/item?id=50994007",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+  "description" : "Link: https://mesmer.tools/free-tools/tts-generator | Score: 145 | Comments: 29 | By: mesmertech",
+  "url" : "https://news.ycombinator.com/item?id=51000025",
+  "answers" : [ ]
+}, {
+  "title" : "Apple Container (2025)",
+  "description" : "Link: https://github.com/apple/container | Score: 203 | Comments: 41 | By: based2",
+  "url" : "https://news.ycombinator.com/item?id=50999318",
+  "answers" : [ ]
+}, {
+  "title" : "A simple shot shows promise to reverse osteoarthritis within weeks",
+  "description" : "Link: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks | Score: 20 | Comments: 0 | By: thelastgallon",
+  "url" : "https://news.ycombinator.com/item?id=51002321",
+  "answers" : [ ]
+}, {
+  "title" : "slean: A faster, drop-in Lean 4 toolchain that just works",
+  "description" : "Link: https://github.com/vjeux/slean | Score: 58 | Comments: 19 | By: bpierre",
+  "url" : "https://news.ycombinator.com/item?id=50982424",
+  "answers" : [ ]
+}, {
+  "title" : "Vending-Bench 3",
+  "description" : "Link: https://andonlabs.com/evals/vending-bench-3 | Score: 142 | Comments: 41 | By: lukaspetersson",
+  "url" : "https://news.ycombinator.com/item?id=50960488",
+  "answers" : [ "Hi HN!\nI&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software.<p>Vending-Bench was created to measure long-term coherence during a time when most AIs were terrible at this. The pace at which models have improved on this dimension in the last few months is staggering. The best models don&#x27;t show degrading performance after thousands of tool calls anymore.<p>What’s new in Vending-Bench 3?\n&gt; Expansion to more machines\n&gt; Multi-agent collaboration\n&gt; Better demand model\n&gt; Real-world messiness: taxes, insurance, human employees, etc.\n&gt; Scripting&#x2F;hooks to let agents automate their own work<p>GPT-6.3 Astra is the clear #1. It&#x27;s the best negotiator, earning enough on its first machine to buy more and grow exponentially." ]
+}, {
+  "title" : "I recorded 28 seconds in 138,583 bytes",
+  "description" : "Link: https://watchdog.io/blog/replay | Score: 11 | Comments: 1 | By: ic4l",
+  "url" : "https://news.ycombinator.com/item?id=50968126",
+  "answers" : [ ]
+}, {
+  "title" : "Opus 5.6 blocks any research in number theory and algebraic geometry",
+  "description" : "Link: https://twitter.com/littmath/status/2135122318204526837 | Score: 479 | Comments: 89 | By: yearoftherabbit",
+  "url" : "https://news.ycombinator.com/item?id=50999499",
+  "answers" : [ ]
+}, {
+  "title" : "Radiance Sweeping – Building Real-Time Global Illumination",
+  "description" : "Link: https://jason.today/radiance-sweeping-post | Score: 27 | Comments: 3 | By: jasonjmcghee",
+  "url" : "https://news.ycombinator.com/item?id=51001954",
+  "answers" : [ ]
+}, {
+  "title" : "The Resurrection of StaLIn",
+  "description" : "Link: http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt | Score: 21 | Comments: 10 | By: frostbyte7",
+  "url" : "https://news.ycombinator.com/item?id=50950740",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Stalin_(Scheme_implementation)\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Stalin_(Scheme_implementation)</a>" ]
+}, {
+  "title" : "I'm canceling my Anthropic Max subscription",
+  "description" : "Score: 62 | Comments: 9 | By: Can_K",
+  "url" : "https://news.ycombinator.com/item?id=51002983",
+  "answers" : [ "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue." ]
+}, {
+  "title" : "Git 2.98",
+  "description" : "Link: https://blog.github.com/open-source/git/highlights-from-git-2-98/ | Score: 207 | Comments: 61 | By: ndr",
+  "url" : "https://news.ycombinator.com/item?id=50994523",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1115628&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1115628&#x2F;</a>" ]
+}, {
+  "title" : "macOS Golden Gate 27.3.1 Released",
+  "description" : "Link: https://support.apple.com/en-us/150285 | Score: 162 | Comments: 93 | By: screenact-app",
+  "url" : "https://news.ycombinator.com/item?id=50997263",
+  "answers" : [ ]
+}, {
+  "title" : "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+  "description" : "Link: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ | Score: 307 | Comments: 91 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=50992330",
+  "answers" : [ ]
+}, {
+  "title" : "Nvidia and SpaceXSI Join the Frontier Model Forum",
+  "description" : "Link: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ | Score: 165 | Comments: 100 | By: antimora",
+  "url" : "https://news.ycombinator.com/item?id=50995231",
+  "answers" : [ ]
+}, {
+  "title" : "GNM – Google's new open-source 3D digital human head engine",
+  "description" : "Link: https://google.github.io/GNM/ | Score: 136 | Comments: 19 | By: unitpriceindex",
+  "url" : "https://news.ycombinator.com/item?id=50997015",
+  "answers" : [ ]
+}, {
+  "title" : "A cheating scandal at the world stone skimming championship",
+  "description" : "Link: https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal | Score: 96 | Comments: 24 | By: filleokus",
+  "url" : "https://news.ycombinator.com/item?id=50919057",
+  "answers" : [ ]
+} ]
