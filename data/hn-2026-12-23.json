@@ -1,0 +1,151 @@
+[ {
+  "title" : "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+  "description" : "Link: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ | Score: 82 | Comments: 37 | By: myhandleisbest",
+  "url" : "https://news.ycombinator.com/item?id=51019266",
+  "answers" : [ ]
+}, {
+  "title" : "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+  "description" : "Link: https://github.com/utmapp/UTM/releases/tag/v5.0.8 | Score: 142 | Comments: 7 | By: BOOSTERHIDROGEN",
+  "url" : "https://news.ycombinator.com/item?id=51018472",
+  "answers" : [ ]
+}, {
+  "title" : "Starship Caught",
+  "description" : "Link: https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt | Score: 1411 | Comments: 748 | By: iamronaldo",
+  "url" : "https://news.ycombinator.com/item?id=51012156",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-catch-attempt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star...</a><p><i>Starship Flight 16</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451</a> (135 comments)" ]
+}, {
+  "title" : "Tell HN: Upvote interesting stories on /newest",
+  "description" : "Score: 764 | Comments: 83 | By: surprisetalk",
+  "url" : "https://news.ycombinator.com/item?id=51008888",
+  "answers" : [ "Friendly reminder: You can influence what appears on the HN frontpage.<p>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the best place to catch stories early.<p>[0] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest</a><p>There are no &quot;downvote&quot; buttons on stories, but you can promote content that you personally prefer.<p>If there are no interesting stories on &#x2F;newest, consider sharing some on &#x2F;submit.<p>[1] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;submit\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;submit</a>" ]
+}, {
+  "title" : "Moonshot Kimi 3.2 Flash",
+  "description" : "Link: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart | Score: 28 | Comments: 3 | By: ma2kx",
+  "url" : "https://news.ycombinator.com/item?id=51019176",
+  "answers" : [ ]
+}, {
+  "title" : "Verified ZDR",
+  "description" : "Link: https://openrouter.ai/blog/announcements/verified-zdr/ | Score: 460 | Comments: 210 | By: Seattle3503",
+  "url" : "https://news.ycombinator.com/item?id=51012951",
+  "answers" : [ ]
+}, {
+  "title" : "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "description" : "Score: 442 | Comments: 49 | By: brushfoot",
+  "url" : "https://news.ycombinator.com/item?id=51016411",
+  "answers" : [ "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.com&#x2F;trust-hub&#x2F;responsible-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261215162727&#x2F;https:&#x2F;&#x2F;www.cloudflare.com&#x2F;trust-hub&#x2F;responsible-ai&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261215162727&#x2F;https:&#x2F;&#x2F;www.cloud...</a><p>Does anyone know what LLMs they&#x27;re now training on customers&#x27; data?" ]
+}, {
+  "title" : "The bitter lesson is still upon us",
+  "description" : "Link: https://plicara.ai/essays/bitter-lesson-still-upon-us/ | Score: 127 | Comments: 60 | By: gmays",
+  "url" : "https://news.ycombinator.com/item?id=51017768",
+  "answers" : [ ]
+}, {
+  "title" : "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "description" : "Link: https://mistral.ai/pricing/ | Score: 293 | Comments: 66 | By: perks_12",
+  "url" : "https://news.ycombinator.com/item?id=51014479",
+  "answers" : [ ]
+}, {
+  "title" : "Targeted model compression leads to compute multipliers",
+  "description" : "Link: https://www.doubleai.com/research/compression-and-mechanistic-intervention | Score: 18 | Comments: 0 | By: ifiamyourllm",
+  "url" : "https://news.ycombinator.com/item?id=51019239",
+  "answers" : [ ]
+}, {
+  "title" : "New York governor vetoes threat to the open web",
+  "description" : "Link: https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web | Score: 429 | Comments: 105 | By: hn_acker",
+  "url" : "https://news.ycombinator.com/item?id=50998293",
+  "answers" : [ "See also <a href=\"https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcome...</a>" ]
+}, {
+  "title" : "We're probably looking at the end of running “stable versions”",
+  "description" : "Link: https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore | Score: 68 | Comments: 39 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=50984879",
+  "answers" : [ ]
+}, {
+  "title" : "Google got Gemini back to the frontier",
+  "description" : "Link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ | Score: 395 | Comments: 182 | By: xnx",
+  "url" : "https://news.ycombinator.com/item?id=51012173",
+  "answers" : [ ]
+}, {
+  "title" : "Clint Eastwood has died",
+  "description" : "Link: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html | Score: 612 | Comments: 146 | By: iamronaldo",
+  "url" : "https://news.ycombinator.com/item?id=51017091",
+  "answers" : [ ]
+}, {
+  "title" : "Happy Birthday, London Underground",
+  "description" : "Link: https://plus.maths.org/happy-birthday-london-underground | Score: 20 | Comments: 4 | By: vismit2000",
+  "url" : "https://news.ycombinator.com/item?id=51019090",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Best book you read in 2026?",
+  "description" : "Score: 366 | Comments: 515 | By: Insanity",
+  "url" : "https://news.ycombinator.com/item?id=51008021",
+  "answers" : [ "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another &quot;best book&quot; thread :)" ]
+}, {
+  "title" : "Baldur's Gate II",
+  "description" : "Link: https://www.filfre.net/2026/12/baldurs-gate-ii/ | Score: 8 | Comments: 2 | By: doppp",
+  "url" : "https://news.ycombinator.com/item?id=51019482",
+  "answers" : [ ]
+}, {
+  "title" : "A woman who mapped the moon",
+  "description" : "Link: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ | Score: 108 | Comments: 7 | By: unpredict",
+  "url" : "https://news.ycombinator.com/item?id=51016173",
+  "answers" : [ ]
+}, {
+  "title" : "The Blood programming language",
+  "description" : "Link: https://github.com/anomalyco/blood | Score: 460 | Comments: 232 | By: closetheloopdev",
+  "url" : "https://news.ycombinator.com/item?id=51013015",
+  "answers" : [ ]
+}, {
+  "title" : "Tiny Hat Linux – the new distro for old computers",
+  "description" : "Link: https://github.com/xyproto/tinyhat | Score: 78 | Comments: 26 | By: Gronnfalk",
+  "url" : "https://news.ycombinator.com/item?id=51016887",
+  "answers" : [ ]
+}, {
+  "title" : "Mistral Discovery: Frontier AI in the hands of scientists",
+  "description" : "Link: https://mistral.ai/news/mistral-discovery/ | Score: 1469 | Comments: 303 | By: notfried",
+  "url" : "https://news.ycombinator.com/item?id=51008586",
+  "answers" : [ ]
+}, {
+  "title" : "New samples for Microsoft Palladium 23 years too late",
+  "description" : "Link: https://strangequery.com/jasonw/palladium/ | Score: 17 | Comments: 3 | By: jheassaun",
+  "url" : "https://news.ycombinator.com/item?id=50998749",
+  "answers" : [ ]
+}, {
+  "title" : "Finding Shakespeare in a Haystack",
+  "description" : "Link: https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack | Score: 52 | Comments: 3 | By: benbreen",
+  "url" : "https://news.ycombinator.com/item?id=50919927",
+  "answers" : [ ]
+}, {
+  "title" : "I love you, William Morris",
+  "description" : "Link: https://www.deadlanguagesociety.com/p/i-love-you-william-morris | Score: 62 | Comments: 8 | By: flimp",
+  "url" : "https://news.ycombinator.com/item?id=51016158",
+  "answers" : [ ]
+}, {
+  "title" : "Microsoft's 1.4B Buildings",
+  "description" : "Link: https://tech.marksblogg.com/ms-buildings-2026-11.html | Score: 4 | Comments: 0 | By: marklit",
+  "url" : "https://news.ycombinator.com/item?id=51019777",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+  "description" : "Link: https://github.com/otthe/elda | Score: 5 | Comments: 0 | By: makes",
+  "url" : "https://news.ycombinator.com/item?id=51019509",
+  "answers" : [ "Hello HN!<p>For the past week I&#x27;ve been working on Elda, a small Erlang dialect with a cleaner syntax: fewer separators, fewer keywords, and operators that work as in most languages. It compiles to plain BEAM, so it works with all of Erlang and OTP.<p>Elda also includes a shell that recompiles and reloads your Elda and Erlang code as you save, without restarting, and an easy way to move a project to rebar3 when it grows.<p>It&#x27;s an early experiment, and I&#x27;d love to hear your feedback." ]
+}, {
+  "title" : "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+  "description" : "Link: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03 | Score: 101 | Comments: 27 | By: petethomas",
+  "url" : "https://news.ycombinator.com/item?id=51018766",
+  "answers" : [ ]
+}, {
+  "title" : "VioletOS: Smartphone operating system built on the seL4 microkernel",
+  "description" : "Link: https://tellviolet.com/ | Score: 135 | Comments: 59 | By: ENadyr",
+  "url" : "https://news.ycombinator.com/item?id=51015197",
+  "answers" : [ ]
+}, {
+  "title" : "The Aurora Beta is here",
+  "description" : "Link: https://aurorasilicon.org/blog/aurora-beta/ | Score: 20 | Comments: 2 | By: divbzero",
+  "url" : "https://news.ycombinator.com/item?id=51018318",
+  "answers" : [ ]
+}, {
+  "title" : "Osaka Castle spent 266 years without a keep",
+  "description" : "Link: https://jivx.com/castles | Score: 41 | Comments: 4 | By: momentmaker",
+  "url" : "https://news.ycombinator.com/item?id=51005138",
+  "answers" : [ ]
+} ]
