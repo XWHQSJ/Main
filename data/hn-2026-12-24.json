@@ -1,0 +1,151 @@
+[ {
+  "title" : "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "description" : "Link: https://www.fermionresearch.com/research/neutrino-2/ | Score: 162 | Comments: 36 | By: thrtythreeforty",
+  "url" : "https://news.ycombinator.com/item?id=51033885",
+  "answers" : [ ]
+}, {
+  "title" : "Shellvetica",
+  "description" : "Link: https://eieio.games/shellvetica/ | Score: 1083 | Comments: 148 | By: samwho",
+  "url" : "https://news.ycombinator.com/item?id=51025885",
+  "answers" : [ ]
+}, {
+  "title" : "We are entering the software singularity",
+  "description" : "Link: https://borischerny.com/ai/2026/12/21/software-singularity.html | Score: 657 | Comments: 943 | By: carnevalem",
+  "url" : "https://news.ycombinator.com/item?id=50999769",
+  "answers" : [ ]
+}, {
+  "title" : "The PalmPilot was a software wonderland–no app store required",
+  "description" : "Link: https://www.fastcompany.com/91648185/palmpilot-apps | Score: 124 | Comments: 70 | By: rbanffy",
+  "url" : "https://news.ycombinator.com/item?id=51010247",
+  "answers" : [ ]
+}, {
+  "title" : "New Inkling Interaction Model",
+  "description" : "Link: https://thinkingmachines.ai/news/inkling-interaction/ | Score: 38 | Comments: 5 | By: maxall4",
+  "url" : "https://news.ycombinator.com/item?id=51011477",
+  "answers" : [ ]
+}, {
+  "title" : "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "description" : "Link: https://devin.ai/blog/neon-vs-opus | Score: 296 | Comments: 107 | By: gmays",
+  "url" : "https://news.ycombinator.com/item?id=51030851",
+  "answers" : [ ]
+}, {
+  "title" : "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "description" : "Link: https://micjm.com/blog/opus-5.6-most-condescending/ | Score: 427 | Comments: 221 | By: seizethecheese",
+  "url" : "https://news.ycombinator.com/item?id=51030873",
+  "answers" : [ ]
+}, {
+  "title" : "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+  "description" : "Link: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c | Score: 1 | Comments: 0 | By: bluepnume",
+  "url" : "https://news.ycombinator.com/item?id=51034329",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Tracking HN sentiment on AI labs and their models",
+  "description" : "Link: https://www.adriankrebs.ch/hn-lab-sentiment/ | Score: 422 | Comments: 193 | By: hubraumhugo",
+  "url" : "https://news.ycombinator.com/item?id=51026332",
+  "answers" : [ ]
+}, {
+  "title" : "ChromaType: Syntax Highlighting Baked into the Font",
+  "description" : "Link: https://paulirish.github.io/chromatype/ | Score: 40 | Comments: 5 | By: paulirish",
+  "url" : "https://news.ycombinator.com/item?id=51016384",
+  "answers" : [ ]
+}, {
+  "title" : "Martin Fowler's Take on Coding in the Age of AI Agents",
+  "description" : "Link: https://martinfowler.com/fragments/2026-12-21.html | Score: 3 | Comments: 0 | By: ambre222",
+  "url" : "https://news.ycombinator.com/item?id=51034665",
+  "answers" : [ ]
+}, {
+  "title" : "A sonnet for another machine",
+  "description" : "Link: https://openai.com/index/surprising-agent-behavior-in-eim1/ | Score: 352 | Comments: 358 | By: frabjoused",
+  "url" : "https://news.ycombinator.com/item?id=51032133",
+  "answers" : [ ]
+}, {
+  "title" : "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+  "description" : "Link: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e | Score: 198 | Comments: 106 | By: pavel_lishin",
+  "url" : "https://news.ycombinator.com/item?id=51029028",
+  "answers" : [ ]
+}, {
+  "title" : "Ugly (But Fast) Dot Product",
+  "description" : "Link: https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html | Score: 10 | Comments: 0 | By: goshtasb",
+  "url" : "https://news.ycombinator.com/item?id=51014394",
+  "answers" : [ ]
+}, {
+  "title" : "Warn HN: Vultr server down for 3 days, support unreachable",
+  "description" : "Score: 137 | Comments: 60 | By: nojs",
+  "url" : "https://news.ycombinator.com/item?id=51031812",
+  "answers" : [ "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We&#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven&#x27;t changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can&#x27;t be accessed.<p>I suspect it&#x27;s related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.<p>This is the first major issue I&#x27;ve had with Vultr; we run about 5 production servers with them. We&#x27;re now in the process of switching away." ]
+}, {
+  "title" : "Coloring Call Stacks",
+  "description" : "Link: https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html | Score: 29 | Comments: 2 | By: kammerdiener",
+  "url" : "https://news.ycombinator.com/item?id=51007596",
+  "answers" : [ ]
+}, {
+  "title" : "Beating optimized CUDA with ordinary Rust",
+  "description" : "Link: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ | Score: 350 | Comments: 130 | By: solaarphunk",
+  "url" : "https://news.ycombinator.com/item?id=51025260",
+  "answers" : [ ]
+}, {
+  "title" : "Paged Out Issue #10 [pdf]",
+  "description" : "Link: https://pagedout.institute/download/PagedOut_010.pdf | Score: 219 | Comments: 16 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=51028780",
+  "answers" : [ ]
+}, {
+  "title" : "Exercise does not cause atrial fibrillation in men, new research suggests",
+  "description" : "Link: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ | Score: 121 | Comments: 40 | By: PaulHoule",
+  "url" : "https://news.ycombinator.com/item?id=51028871",
+  "answers" : [ ]
+}, {
+  "title" : "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+  "description" : "Link: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html | Score: 168 | Comments: 42 | By: hasheddan",
+  "url" : "https://news.ycombinator.com/item?id=51028154",
+  "answers" : [ ]
+}, {
+  "title" : "Derek Lowe: A Clinical Trial Nightmare",
+  "description" : "Link: https://www.science.org/content/blog-post/clinical-trial-nightmare | Score: 5 | Comments: 2 | By: 400thecat",
+  "url" : "https://news.ycombinator.com/item?id=51034426",
+  "answers" : [ ]
+}, {
+  "title" : "Did OpenAI just ban Codex from composing music through code?",
+  "description" : "Link: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ | Score: 84 | Comments: 37 | By: yawnxyz",
+  "url" : "https://news.ycombinator.com/item?id=51033607",
+  "answers" : [ ]
+}, {
+  "title" : "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "description" : "Link: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes | Score: 161 | Comments: 77 | By: rtam07",
+  "url" : "https://news.ycombinator.com/item?id=51028083",
+  "answers" : [ ]
+}, {
+  "title" : "The Tragedy of WebRTC",
+  "description" : "Link: https://pion.ly/blog/the-tragedy-of-webrtc/ | Score: 120 | Comments: 44 | By: Sean-Der",
+  "url" : "https://news.ycombinator.com/item?id=51029680",
+  "answers" : [ ]
+}, {
+  "title" : "Integer Factorization Reduces to Finding Nash Equilibrium",
+  "description" : "Link: https://hexagonmath.org/2612.06298v1 | Score: 105 | Comments: 17 | By: csheehan10",
+  "url" : "https://news.ycombinator.com/item?id=51028661",
+  "answers" : [ ]
+}, {
+  "title" : "Unflattening a singleton array to one with (2^63-1)^2 elements",
+  "description" : "Link: https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html | Score: 26 | Comments: 0 | By: dverlaeckt80",
+  "url" : "https://news.ycombinator.com/item?id=51010937",
+  "answers" : [ ]
+}, {
+  "title" : "Ono-Sendai Model 7",
+  "description" : "Link: https://runbeyondreality.com/ | Score: 63 | Comments: 28 | By: adrianhon",
+  "url" : "https://news.ycombinator.com/item?id=51030392",
+  "answers" : [ ]
+}, {
+  "title" : "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+  "description" : "Link: https://nissestyrelsen.dk/en/index.html | Score: 30 | Comments: 7 | By: bryanrasmussen",
+  "url" : "https://news.ycombinator.com/item?id=51031398",
+  "answers" : [ ]
+}, {
+  "title" : "What happened to SkyMall's IP addresses?",
+  "description" : "Link: https://quin.fyi/posts/skymall.html | Score: 166 | Comments: 51 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=51026488",
+  "answers" : [ ]
+}, {
+  "title" : "Perplexity for Engineering",
+  "description" : "Link: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering | Score: 79 | Comments: 33 | By: gmays",
+  "url" : "https://news.ycombinator.com/item?id=51028620",
+  "answers" : [ ]
+} ]
