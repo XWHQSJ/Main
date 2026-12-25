@@ -1,0 +1,151 @@
+[ {
+  "title" : "Open-source AI backers are organizing for a Washington fight",
+  "description" : "Link: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight | Score: 1463 | Comments: 512 | By: jorispeeters",
+  "url" : "https://news.ycombinator.com/item?id=51027595",
+  "answers" : [ ]
+}, {
+  "title" : "Opus had silently removed full protein sequences from our mutation SFT data",
+  "description" : "Link: https://twitter.com/wufang40615703/status/2136311263143874671 | Score: 388 | Comments: 119 | By: pr337h4m",
+  "url" : "https://news.ycombinator.com/item?id=51046440",
+  "answers" : [ ]
+}, {
+  "title" : "What's New in Ruby 4.1",
+  "description" : "Link: https://nithinbekal.com/posts/ruby-4-1/ | Score: 133 | Comments: 42 | By: nithinbekal",
+  "url" : "https://news.ycombinator.com/item?id=51045612",
+  "answers" : [ ]
+}, {
+  "title" : "Getting Started with Open Models",
+  "description" : "Link: https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0 | Score: 989 | Comments: 139 | By: abalashov",
+  "url" : "https://news.ycombinator.com/item?id=50991550",
+  "answers" : [ "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged." ]
+}, {
+  "title" : "Backdoor in upstream anacron since Dec 2025",
+  "description" : "Link: https://www.openwall.com/lists/oss-security/2026/12/24/12 | Score: 503 | Comments: 153 | By: amlweems",
+  "url" : "https://news.ycombinator.com/item?id=51041924",
+  "answers" : [ ]
+}, {
+  "title" : "A full 0-click AirDrop chain from a TLS bug",
+  "description" : "Link: https://calif.io/research/airdrop | Score: 278 | Comments: 77 | By: tech234a",
+  "url" : "https://news.ycombinator.com/item?id=51043148",
+  "answers" : [ ]
+}, {
+  "title" : "Zerotier Data Security Incident",
+  "description" : "Link: https://status.zerotier.com/posts/details/PEAUZTB | Score: 95 | Comments: 45 | By: deepspace",
+  "url" : "https://news.ycombinator.com/item?id=51045551",
+  "answers" : [ ]
+}, {
+  "title" : "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+  "description" : "Link: https://regolith-desktop.com/ | Score: 18 | Comments: 0 | By: kermatt",
+  "url" : "https://news.ycombinator.com/item?id=51046821",
+  "answers" : [ ]
+}, {
+  "title" : "CollectWise (YC F24) Is Hiring",
+  "description" : "Link: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure | Score: 1 | Comments: 0 | By: OBrien_1107",
+  "url" : "https://news.ycombinator.com/item?id=51046929",
+  "answers" : [ ]
+}, {
+  "title" : "Tell HN: Merry Christmas",
+  "description" : "Score: 1251 | Comments: 386 | By: Bluestein",
+  "url" : "https://news.ycombinator.com/item?id=51039205",
+  "answers" : [ "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START&#x2F;loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768&#x2F;N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre>" ]
+}, {
+  "title" : "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "description" : "Link: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ | Score: 487 | Comments: 224 | By: trollied",
+  "url" : "https://news.ycombinator.com/item?id=51039008",
+  "answers" : [ ]
+}, {
+  "title" : "Evenlab, a new color space",
+  "description" : "Link: https://meetevenlab.vercel.app/ | Score: 27 | Comments: 5 | By: hn-aarvin",
+  "url" : "https://news.ycombinator.com/item?id=51046539",
+  "answers" : [ ]
+}, {
+  "title" : "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+  "description" : "Link: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ | Score: 804 | Comments: 1074 | By: jacquesm",
+  "url" : "https://news.ycombinator.com/item?id=51036098",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>" ]
+}, {
+  "title" : "Anacron was backdoored, what now",
+  "description" : "Link: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ | Score: 40 | Comments: 18 | By: todsacerdoti",
+  "url" : "https://news.ycombinator.com/item?id=51045657",
+  "answers" : [ ]
+}, {
+  "title" : "The hard problem of consciousness doesn't correlate with anything",
+  "description" : "Link: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness | Score: 256 | Comments: 444 | By: paulpauper",
+  "url" : "https://news.ycombinator.com/item?id=51030842",
+  "answers" : [ ]
+}, {
+  "title" : "Shellvetica",
+  "description" : "Link: https://eieio.games/shellvetica/ | Score: 1377 | Comments: 166 | By: samwho",
+  "url" : "https://news.ycombinator.com/item?id=51025885",
+  "answers" : [ ]
+}, {
+  "title" : "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+  "description" : "Link: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records | Score: 249 | Comments: 120 | By: Jimmc414",
+  "url" : "https://news.ycombinator.com/item?id=51040075",
+  "answers" : [ ]
+}, {
+  "title" : "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+  "description" : "Link: https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html | Score: 174 | Comments: 86 | By: toomuchtodo",
+  "url" : "https://news.ycombinator.com/item?id=51028723",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH</a>" ]
+}, {
+  "title" : "Roc is sans-io",
+  "description" : "Link: https://arjunbajaj.com/roc-is-sans-io/ | Score: 131 | Comments: 28 | By: arjunbajaj",
+  "url" : "https://news.ycombinator.com/item?id=51042528",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Say Sans – see how English sounds",
+  "description" : "Link: https://adam.am/saysans/ | Score: 222 | Comments: 110 | By: adammiribyan",
+  "url" : "https://news.ycombinator.com/item?id=51028540",
+  "answers" : [ ]
+}, {
+  "title" : "The IBM mainframe: How it runs and why it survives (2023)",
+  "description" : "Link: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ | Score: 168 | Comments: 81 | By: abixb",
+  "url" : "https://news.ycombinator.com/item?id=51032936",
+  "answers" : [ ]
+}, {
+  "title" : "I built a live commentator for my kids' table hockey game",
+  "description" : "Link: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ | Score: 155 | Comments: 26 | By: Brajeshwar",
+  "url" : "https://news.ycombinator.com/item?id=51035762",
+  "answers" : [ ]
+}, {
+  "title" : "I spent three months investigating Pangram's false positives",
+  "description" : "Link: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/ | Score: 150 | Comments: 83 | By: ravenical",
+  "url" : "https://news.ycombinator.com/item?id=51023662",
+  "answers" : [ ]
+}, {
+  "title" : "Cutting files is a broken abstraction",
+  "description" : "Link: https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/ | Score: 81 | Comments: 31 | By: ankitg12",
+  "url" : "https://news.ycombinator.com/item?id=51021064",
+  "answers" : [ ]
+}, {
+  "title" : "An Ode to Header Files (2025)",
+  "description" : "Link: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html | Score: 123 | Comments: 94 | By: faresahmed",
+  "url" : "https://news.ycombinator.com/item?id=51041097",
+  "answers" : [ ]
+}, {
+  "title" : "Windows 3.1 source code from OS/2 leaked",
+  "description" : "Link: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code | Score: 55 | Comments: 7 | By: khangaroo",
+  "url" : "https://news.ycombinator.com/item?id=51046210",
+  "answers" : [ ]
+}, {
+  "title" : "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "description" : "Link: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda | Score: 1186 | Comments: 718 | By: theanonymousone",
+  "url" : "https://news.ycombinator.com/item?id=51036170",
+  "answers" : [ ]
+}, {
+  "title" : "Meta's legal exposure for spammy ads isn't going away quickly",
+  "description" : "Link: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm | Score: 70 | Comments: 14 | By: hn_acker",
+  "url" : "https://news.ycombinator.com/item?id=51044928",
+  "answers" : [ ]
+}, {
+  "title" : "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+  "description" : "Link: https://github.com/Ionavel/WPSplinter-askey | Score: 24 | Comments: 0 | By: Ionavel",
+  "url" : "https://news.ycombinator.com/item?id=51045685",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "description" : "Link: https://mackgrenfell.com/berlin-wall | Score: 262 | Comments: 91 | By: mektrik",
+  "url" : "https://news.ycombinator.com/item?id=51035998",
+  "answers" : [ ]
+} ]
