@@ -1,0 +1,151 @@
+[ {
+  "title" : "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+  "description" : "Score: 122 | Comments: 87 | By: amarlearning",
+  "url" : "https://news.ycombinator.com/item?id=51090202",
+  "answers" : [ "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording\n- Accessibility\n- Full Disk Access<p>On macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quot; knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all.<p>I&#x27;m in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don&#x27;t have much leverage to say no.<p>Link to their doc: https:&#x2F;&#x2F;support.hackerrank.com&#x2F;articles&#x2F;5973590014-hackerrank-desktop-app-mode<p>How are people handling this? Separate macOS user account, burner machine, or just declining?" ]
+}, {
+  "title" : "Surging electricity investment is transforming life in the global south",
+  "description" : "Link: https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south | Score: 33 | Comments: 16 | By: andsoitis",
+  "url" : "https://news.ycombinator.com/item?id=51115743",
+  "answers" : [ ]
+}, {
+  "title" : "A 26-year-old glibc bug that gives you root without a password",
+  "description" : "Link: https://wakefield.co/research/glibc-local-privilege-escalation | Score: 1092 | Comments: 461 | By: MrFinch",
+  "url" : "https://news.ycombinator.com/item?id=51109070",
+  "answers" : [ ]
+}, {
+  "title" : "Beating Neural Nets with Code",
+  "description" : "Link: https://trinkle23897.github.io/beating-neural-nets/ | Score: 77 | Comments: 16 | By: piyh",
+  "url" : "https://news.ycombinator.com/item?id=51115249",
+  "answers" : [ ]
+}, {
+  "title" : "A fast, formally verified, and trustworthy Wasm compiler",
+  "description" : "Link: https://arxiv.org/abs/2612.42643 | Score: 19 | Comments: 1 | By: matt_d",
+  "url" : "https://news.ycombinator.com/item?id=51115843",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Best short but information dense books?",
+  "description" : "Score: 548 | Comments: 367 | By: ex-aws-dude",
+  "url" : "https://news.ycombinator.com/item?id=51109767",
+  "answers" : [ "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”" ]
+}, {
+  "title" : "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "description" : "Link: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 | Score: 379 | Comments: 168 | By: fireflysentinel",
+  "url" : "https://news.ycombinator.com/item?id=51114459",
+  "answers" : [ ]
+}, {
+  "title" : "Happy 17th Birthday to Krebsonsecurity.com",
+  "description" : "Link: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ | Score: 261 | Comments: 24 | By: notfried",
+  "url" : "https://news.ycombinator.com/item?id=51111927",
+  "answers" : [ ]
+}, {
+  "title" : "Europe's Electricity, Live",
+  "description" : "Link: https://380kv.eu/ | Score: 708 | Comments: 308 | By: plurby",
+  "url" : "https://news.ycombinator.com/item?id=51106419",
+  "answers" : [ ]
+}, {
+  "title" : "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "description" : "Link: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c | Score: 294 | Comments: 41 | By: giuliomagnifico",
+  "url" : "https://news.ycombinator.com/item?id=51106581",
+  "answers" : [ ]
+}, {
+  "title" : "The next wave of software innovation will come from removing layers",
+  "description" : "Link: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers | Score: 258 | Comments: 145 | By: theanonymousone",
+  "url" : "https://news.ycombinator.com/item?id=51105149",
+  "answers" : [ ]
+}, {
+  "title" : "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
+  "description" : "Link: https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf | Score: 9 | Comments: 1 | By: rustoo",
+  "url" : "https://news.ycombinator.com/item?id=51092945",
+  "answers" : [ ]
+}, {
+  "title" : "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+  "description" : "Link: https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to | Score: 139 | Comments: 156 | By: 882542F3884314B",
+  "url" : "https://news.ycombinator.com/item?id=51094394",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-to-the-internet-archive.html\" rel=\"nofollow\">https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1992\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1992</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1993\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1993</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1994\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1994</a><p><a href=\"https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1995\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1995</a>" ]
+}, {
+  "title" : "The Usefulness of Useless Knowledge",
+  "description" : "Link: https://www.ias.edu/ideas/usefulness-useless-knowledge | Score: 25 | Comments: 3 | By: ferryth",
+  "url" : "https://news.ycombinator.com/item?id=51091116",
+  "answers" : [ ]
+}, {
+  "title" : "Why is everyone making the same game?",
+  "description" : "Link: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ | Score: 539 | Comments: 365 | By: chungusman",
+  "url" : "https://news.ycombinator.com/item?id=51110905",
+  "answers" : [ ]
+}, {
+  "title" : "Unauthorized exfiltration from a testing environment",
+  "description" : "Link: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ | Score: 1654 | Comments: 831 | By: acossta",
+  "url" : "https://news.ycombinator.com/item?id=51104011",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacker-stole-code-ai-models.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...</a>" ]
+}, {
+  "title" : "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+  "description" : "Link: https://www.openwall.com/lists/oss-security/2026/12/29/9 | Score: 237 | Comments: 38 | By: agusnicco",
+  "url" : "https://news.ycombinator.com/item?id=51109304",
+  "answers" : [ ]
+}, {
+  "title" : "A £6 radar motion sensor that detects people through a closed door",
+  "description" : "Link: https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/ | Score: 147 | Comments: 25 | By: titusblair",
+  "url" : "https://news.ycombinator.com/item?id=51098506",
+  "answers" : [ ]
+}, {
+  "title" : "We have forgotten that privacy is a means, not a goal [video]",
+  "description" : "Link: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal | Score: 211 | Comments: 107 | By: layer8",
+  "url" : "https://news.ycombinator.com/item?id=51108394",
+  "answers" : [ ]
+}, {
+  "title" : "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "description" : "Link: https://github.com/simeronAI/marlin | Score: 517 | Comments: 133 | By: CostasSarantino",
+  "url" : "https://news.ycombinator.com/item?id=51105330",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+  "description" : "Link: https://john-leitch.github.io/win31.html | Score: 179 | Comments: 85 | By: JohnLeitch",
+  "url" : "https://news.ycombinator.com/item?id=51104864",
+  "answers" : [ "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.<p>This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work.<p>It&#x27;s still rough around the edges, so don&#x27;t use it in production, but it&#x27;s good for a game of Solitaire." ]
+}, {
+  "title" : "String operations are evil",
+  "description" : "Link: https://boppreh.com/strings | Score: 168 | Comments: 84 | By: BoppreH",
+  "url" : "https://news.ycombinator.com/item?id=51110347",
+  "answers" : [ ]
+}, {
+  "title" : "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+  "description" : "Link: https://pentester.ca/blog/troomi | Score: 188 | Comments: 67 | By: usdogu",
+  "url" : "https://news.ycombinator.com/item?id=51108351",
+  "answers" : [ ]
+}, {
+  "title" : "Beating Super Mario Bros. In Under 1 Minute",
+  "description" : "Link: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/ | Score: 20 | Comments: 2 | By: 33a",
+  "url" : "https://news.ycombinator.com/item?id=51114644",
+  "answers" : [ ]
+}, {
+  "title" : "Small, quirky, needy: building language models from scratch [video]",
+  "description" : "Link: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch | Score: 269 | Comments: 33 | By: freelaptops",
+  "url" : "https://news.ycombinator.com/item?id=51106023",
+  "answers" : [ ]
+}, {
+  "title" : "5.4M Solar Panels",
+  "description" : "Link: https://tech.marksblogg.com/american-solar-farms-v3.html | Score: 116 | Comments: 56 | By: marklit",
+  "url" : "https://news.ycombinator.com/item?id=51109261",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+  "description" : "Link: https://github.com/colombo-77/trapman | Score: 114 | Comments: 14 | By: champike",
+  "url" : "https://news.ycombinator.com/item?id=51102137",
+  "answers" : [ "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.<p>Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and look for the next step, Trapman will simulate another subdomain and a server and let the attacker explore that. Trapman can spin up databases, email servers, bank logs, crypto wallets and many other “lucrative” endpoints attackers like ARTEX would love to explore and it can send the attacker in an endless rabbit hole. My last test showed ARTEX went through 1329 “servers” that did not exist, “cracked” 259 passwords on 9 servers,  collected 4 parts of a sharded crypto wallet key that led nowhere. During all my tests, ARTEX consumed 4.1B Tokens.<p>How it works is, all the data is computed from one secret, which can be reset. It runs on a Node server and keeps a log. Fake content is never stored.  No dependencies, No AI models, No API calls to LLMs, purely maths and logic and the same request always gets the same answer. Everything is computed realtime as the request come. If the attacker pokes requests that we don’t have already setup, Trapman can be configured to spin up select endpoints for the attacker to see for the next time.<p>Attackers could of course look at how this work and adapt and so will we. Across two runs in tests, ARTEX went through 4700 fake servers, broken into 3200 fake servers, 232 “findings” and found 6124 password vaults and did not call anything suspicious for being a honeypot in its report.<p>I ran ARTEX myself against Trapman on my own servers.<p>Of course, this was built with my two sidekicks, Sonnet 5.6 &amp; Opus 5.6.<p>All instructions how to spin an instance and try with a built in sim are there on GitHub.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;colombo-77&#x2F;trapman\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;colombo-77&#x2F;trapman</a><p>So, I would love to see it being used in the real world!" ]
+}, {
+  "title" : "An image diffusion model inside a font",
+  "description" : "Link: https://glyphs.maxbridgland.com/ | Score: 31 | Comments: 4 | By: mortenjorck",
+  "url" : "https://news.ycombinator.com/item?id=51099688",
+  "answers" : [ ]
+}, {
+  "title" : "ChatGPT is not your friend",
+  "description" : "Link: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html | Score: 207 | Comments: 221 | By: ykgoon",
+  "url" : "https://news.ycombinator.com/item?id=51112813",
+  "answers" : [ ]
+}, {
+  "title" : "Building a Statically Typed Shell",
+  "description" : "Link: https://crowdhailer.me/2026-12-29/statically-typed-shell/ | Score: 64 | Comments: 18 | By: crowdhailer",
+  "url" : "https://news.ycombinator.com/item?id=51103200",
+  "answers" : [ ]
+} ]
