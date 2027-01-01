@@ -1,0 +1,151 @@
+[ {
+  "title" : "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "description" : "Link: https://github.com/openai/codex/issues/71902 | Score: 139 | Comments: 37 | By: aiunpacks",
+  "url" : "https://news.ycombinator.com/item?id=51143884",
+  "answers" : [ ]
+}, {
+  "title" : "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "description" : "Link: https://thelastshelf.org/ | Score: 453 | Comments: 83 | By: rzk",
+  "url" : "https://news.ycombinator.com/item?id=51137492",
+  "answers" : [ ]
+}, {
+  "title" : "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+  "description" : "Link: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ | Score: 128 | Comments: 28 | By: Jimmc414",
+  "url" : "https://news.ycombinator.com/item?id=51143406",
+  "answers" : [ ]
+}, {
+  "title" : "River-1-Base: 2.66T-parameter open-weight model",
+  "description" : "Link: https://river.ai/river-1-base | Score: 837 | Comments: 200 | By: jasondavies",
+  "url" : "https://news.ycombinator.com/item?id=51136885",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>" ]
+}, {
+  "title" : "Another jaguar spotted in Arizona, raising hope for species in US",
+  "description" : "Link: https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91 | Score: 59 | Comments: 24 | By: 1659447091",
+  "url" : "https://news.ycombinator.com/item?id=51114427",
+  "answers" : [ ]
+}, {
+  "title" : "Squid reveal a different evolutionary route to complex nervous systems",
+  "description" : "Link: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ | Score: 92 | Comments: 9 | By: momentmaker",
+  "url" : "https://news.ycombinator.com/item?id=51139122",
+  "answers" : [ ]
+}, {
+  "title" : "Bliss lies on the other side of boredom",
+  "description" : "Link: https://www.henrikkarlsson.xyz/p/boredom | Score: 111 | Comments: 9 | By: saikatsg",
+  "url" : "https://news.ycombinator.com/item?id=51136895",
+  "answers" : [ ]
+}, {
+  "title" : "Tell HN: Opus 5.5 is aggressively checking licenses",
+  "description" : "Score: 557 | Comments: 404 | By: matt3210",
+  "url" : "https://news.ycombinator.com/item?id=51139671",
+  "answers" : [ "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I&#x27;ll switch to codex." ]
+}, {
+  "title" : "Optimus Gen 3 plays soccer [video]",
+  "description" : "Link: https://www.youtube.com/watch?v=QdqXwaX1sqg | Score: 119 | Comments: 95 | By: holler",
+  "url" : "https://news.ycombinator.com/item?id=51137210",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309</a>" ]
+}, {
+  "title" : "\"Read Kierkegaard. and Flush.\"",
+  "description" : "Link: https://oldster.substack.com/p/read-kierkegaard-and-flush | Score: 22 | Comments: 1 | By: NaOH",
+  "url" : "https://news.ycombinator.com/item?id=51108697",
+  "answers" : [ ]
+}, {
+  "title" : "The Joy of Kintsugi",
+  "description" : "Link: https://www.autodidacts.io/the-joy-of-kintsugi/ | Score: 63 | Comments: 14 | By: Curiositry",
+  "url" : "https://news.ycombinator.com/item?id=51142878",
+  "answers" : [ ]
+}, {
+  "title" : "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+  "description" : "Link: https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles | Score: 91 | Comments: 34 | By: downbad_",
+  "url" : "https://news.ycombinator.com/item?id=51133319",
+  "answers" : [ ]
+}, {
+  "title" : "Espix: A small Unix-like operating system for the ESP32",
+  "description" : "Link: https://github.com/RoanBrand/espix | Score: 57 | Comments: 10 | By: sohkamyung",
+  "url" : "https://news.ycombinator.com/item?id=51128948",
+  "answers" : [ ]
+}, {
+  "title" : "Open Problems in History",
+  "description" : "Link: https://historyproblems.com/about | Score: 162 | Comments: 48 | By: whythismatters",
+  "url" : "https://news.ycombinator.com/item?id=51139625",
+  "answers" : [ "The list is at <a href=\"https:&#x2F;&#x2F;historyproblems.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>" ]
+}, {
+  "title" : "Keeping SSH keys off my laptop",
+  "description" : "Link: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ | Score: 108 | Comments: 32 | By: taubek",
+  "url" : "https://news.ycombinator.com/item?id=51141224",
+  "answers" : [ ]
+}, {
+  "title" : "When Dennis Hopper learned his father faked his death to spy in WWII",
+  "description" : "Link: https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/ | Score: 48 | Comments: 2 | By: thunderbong",
+  "url" : "https://news.ycombinator.com/item?id=51130173",
+  "answers" : [ ]
+}, {
+  "title" : "Grok 5",
+  "description" : "Link: https://spacexsi.com/news/grok-5 | Score: 964 | Comments: 665 | By: jdoliner",
+  "url" : "https://news.ycombinator.com/item?id=51138528",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+  "description" : "Link: https://henrygetz.github.io/PhotoBomb3D/ | Score: 31 | Comments: 1 | By: photofold3d",
+  "url" : "https://news.ycombinator.com/item?id=51143447",
+  "answers" : [ "Hey Hacker News community, I just thought I&#x27;d share a fun project with you guys that I made for myself.<p>Try me here: <a href=\"https:&#x2F;&#x2F;henrygetz.github.io&#x2F;PhotoBomb3D&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;henrygetz.github.io&#x2F;PhotoBomb3D&#x2F;</a><p>I&#x27;ve always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine&#x27;s head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.<p>I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.<p>I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you&#x27;ve never made one of these before, so it&#x27;s really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case.<p>I&#x27;m really happy with how it turned out on both desktop and mobile. I hope it&#x27;s helpful and interesting to you, and I would love any comments or feedback you guys have!<p>Happy folding!<p>(yes this is a new account post, sorry! I&#x27;ve read a lot of posts and things in the past years, just never had a reason to create an account)" ]
+}, {
+  "title" : "TinyGo on a Macintosh Plus",
+  "description" : "Link: https://dave.cheney.net/tinygo-m68k/ | Score: 37 | Comments: 6 | By: davecheney",
+  "url" : "https://news.ycombinator.com/item?id=51124141",
+  "answers" : [ ]
+}, {
+  "title" : "1950s television – 6 channels, live streaming",
+  "description" : "Link: https://1950stelevision.com/ | Score: 30 | Comments: 8 | By: ggm",
+  "url" : "https://news.ycombinator.com/item?id=51081370",
+  "answers" : [ ]
+}, {
+  "title" : "FreeBSD Is Ready for 2038",
+  "description" : "Link: https://vivianvoss.net/blog/freebsd-2038 | Score: 55 | Comments: 38 | By: Brajeshwar",
+  "url" : "https://news.ycombinator.com/item?id=51132961",
+  "answers" : [ ]
+}, {
+  "title" : "Humans will walk on the moon again before HS2 is finished",
+  "description" : "Link: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished | Score: 95 | Comments: 119 | By: speckx",
+  "url" : "https://news.ycombinator.com/item?id=51137603",
+  "answers" : [ ]
+}, {
+  "title" : "Gemini Neon Nerfed",
+  "description" : "Link: https://www.nerfcheck.com | Score: 17 | Comments: 1 | By: frostbyte64",
+  "url" : "https://news.ycombinator.com/item?id=51143400",
+  "answers" : [ ]
+}, {
+  "title" : "Nice Plaintext Formats",
+  "description" : "Link: https://aartaka.me/plaintext-formats.html | Score: 128 | Comments: 62 | By: zdw",
+  "url" : "https://news.ycombinator.com/item?id=51104900",
+  "answers" : [ ]
+}, {
+  "title" : "The $25B Eigenvector (2006) [pdf]",
+  "description" : "Link: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf | Score: 92 | Comments: 32 | By: jxmorris12",
+  "url" : "https://news.ycombinator.com/item?id=51140829",
+  "answers" : [ ]
+}, {
+  "title" : "A new generation of futexes",
+  "description" : "Link: https://lwn.net/Articles/1102988/ | Score: 43 | Comments: 1 | By: Georgelemental",
+  "url" : "https://news.ycombinator.com/item?id=51129161",
+  "answers" : [ ]
+}, {
+  "title" : "Home Assistant, beyond the light switch",
+  "description" : "Link: https://dr-knz.net/ha/ | Score: 169 | Comments: 87 | By: knz42",
+  "url" : "https://news.ycombinator.com/item?id=51133521",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Good alternatives to Claude?",
+  "description" : "Score: 330 | Comments: 194 | By: Michelangelo11",
+  "url" : "https://news.ycombinator.com/item?id=51139409",
+  "answers" : [ "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too many weird changes on its own, for &quot;safety&quot; or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that&#x27;s without getting into the recent privacy breaches.<p>Astra is currently ... <i>OK</i>, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?" ]
+}, {
+  "title" : "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "description" : "Link: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions | Score: 191 | Comments: 132 | By: EA-3167",
+  "url" : "https://news.ycombinator.com/item?id=51139415",
+  "answers" : [ ]
+}, {
+  "title" : "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+  "description" : "Link: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home | Score: 7 | Comments: 0 | By: felineflock",
+  "url" : "https://news.ycombinator.com/item?id=51144190",
+  "answers" : [ ]
+} ]
