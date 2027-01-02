@@ -1,0 +1,151 @@
+[ {
+  "title" : "Stewart Brand has died",
+  "description" : "Link: https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html | Score: 462 | Comments: 76 | By: loganfrederick",
+  "url" : "https://news.ycombinator.com/item?id=51155532",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-brand-dead.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra...</a>, <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ</a><p><a href=\"http:&#x2F;&#x2F;oldvcr.blogspot.com&#x2F;2027&#x2F;01&#x2F;stewart-brand-has-died.html\" rel=\"nofollow\">http:&#x2F;&#x2F;oldvcr.blogspot.com&#x2F;2027&#x2F;01&#x2F;stewart-brand-has-died.ht...</a>" ]
+}, {
+  "title" : "StarCraft Ghost Full Game Restored (Mostly)",
+  "description" : "Link: https://ghost.hack.build | Score: 145 | Comments: 45 | By: virgilvox",
+  "url" : "https://news.ycombinator.com/item?id=51156201",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: What tools are you using to avoid AI lock in?",
+  "description" : "Score: 513 | Comments: 459 | By: newswangerd",
+  "url" : "https://news.ycombinator.com/item?id=51147014",
+  "answers" : [ "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.<p>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<p>With all of that in mind, what tools and models are you using to avoid vendor lock in?" ]
+}, {
+  "title" : "Blood language: More sweat and tears than proper benchmarking",
+  "description" : "Link: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 | Score: 90 | Comments: 34 | By: ai_critic",
+  "url" : "https://news.ycombinator.com/item?id=51156787",
+  "answers" : [ ]
+}, {
+  "title" : "2026 in LLMs: The year of tools in a loop",
+  "description" : "Link: https://simonwillison.net/2027/Jan/1/2026-in-llms/ | Score: 225 | Comments: 106 | By: simonw",
+  "url" : "https://news.ycombinator.com/item?id=51154827",
+  "answers" : [ ]
+}, {
+  "title" : "3D printing: How we print our own server parts",
+  "description" : "Link: https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/ | Score: 86 | Comments: 33 | By: _____k",
+  "url" : "https://news.ycombinator.com/item?id=51122560",
+  "answers" : [ ]
+}, {
+  "title" : "TRELLIS.3",
+  "description" : "Link: https://microsoft.github.io/TRELLIS.3/ | Score: 787 | Comments: 251 | By: lasajar",
+  "url" : "https://news.ycombinator.com/item?id=51148915",
+  "answers" : [ ]
+}, {
+  "title" : "How many hours does it take to make a friend?",
+  "description" : "Link: https://journals.sagepub.com/doi/epub/10.1177/0265407518761225 | Score: 22 | Comments: 9 | By: AFF87",
+  "url" : "https://news.ycombinator.com/item?id=51130398",
+  "answers" : [ ]
+}, {
+  "title" : "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "description" : "Link: https://ooopsie.dev/ | Score: 231 | Comments: 103 | By: mattgodbolt",
+  "url" : "https://news.ycombinator.com/item?id=51146566",
+  "answers" : [ "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie\" rel=\"nofollow\">https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie</a> has more details)" ]
+}, {
+  "title" : "Vim flaw allows Linux, macOS command execution when opening files",
+  "description" : "Link: https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh | Score: 242 | Comments: 69 | By: wondersky",
+  "url" : "https://news.ycombinator.com/item?id=51092557",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>" ]
+}, {
+  "title" : "Turn your Mermaid architecture into claymotion",
+  "description" : "Link: https://suvirbhargav.github.io/claymaid/ | Score: 109 | Comments: 10 | By: suvirb",
+  "url" : "https://news.ycombinator.com/item?id=51130128",
+  "answers" : [ ]
+}, {
+  "title" : "What if the bottleneck is software demand, not supply?",
+  "description" : "Link: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ | Score: 583 | Comments: 507 | By: lokicik",
+  "url" : "https://news.ycombinator.com/item?id=51147917",
+  "answers" : [ ]
+}, {
+  "title" : "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+  "description" : "Link: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ | Score: 219 | Comments: 73 | By: ChrisArchitect",
+  "url" : "https://news.ycombinator.com/item?id=51151577",
+  "answers" : [ ]
+}, {
+  "title" : "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+  "description" : "Link: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf | Score: 39 | Comments: 20 | By: Jimmc414",
+  "url" : "https://news.ycombinator.com/item?id=51156396",
+  "answers" : [ ]
+}, {
+  "title" : "Detecting speech without AI in just 18 KiB of C",
+  "description" : "Link: https://arxiv.org/abs/2612.49265 | Score: 220 | Comments: 34 | By: freelaptops",
+  "url" : "https://news.ycombinator.com/item?id=51152038",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: What career will you switch to when AI replaces developers?",
+  "description" : "Score: 539 | Comments: 1073 | By: DGAP",
+  "url" : "https://news.ycombinator.com/item?id=51146328",
+  "answers" : [ "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779" ]
+}, {
+  "title" : "Ask HN: What hidden gems did you ship in 2026?",
+  "description" : "Score: 172 | Comments: 365 | By: philbo",
+  "url" : "https://news.ycombinator.com/item?id=51144935",
+  "answers" : [ "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.<p>That&#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.<p>So this thread is for people to shout about any lesser-known projects that sunk off &#x2F;newest without troubling the front page. Show me your hidden gems!" ]
+}, {
+  "title" : "River-1-Base: 2.66T-parameter open-weight model",
+  "description" : "Link: https://river.ai/river-1-base | Score: 1110 | Comments: 267 | By: jasondavies",
+  "url" : "https://news.ycombinator.com/item?id=51136885",
+  "answers" : [ "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>" ]
+}, {
+  "title" : "The frustrations of Show HN in the AI age",
+  "description" : "Link: https://timjansen.id/p/feed/post/21 | Score: 373 | Comments: 223 | By: tjansen",
+  "url" : "https://news.ycombinator.com/item?id=51147905",
+  "answers" : [ ]
+}, {
+  "title" : "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+  "description" : "Link: https://www.petervijeh.com/projects/iran-strike | Score: 266 | Comments: 149 | By: p-s-v",
+  "url" : "https://news.ycombinator.com/item?id=51155182",
+  "answers" : [ ]
+}, {
+  "title" : "Is there anything left in the dream of cold fusion?",
+  "description" : "Link: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ | Score: 93 | Comments: 145 | By: bcaulfield",
+  "url" : "https://news.ycombinator.com/item?id=51153027",
+  "answers" : [ ]
+}, {
+  "title" : "Ask HN: Print magazines worth supporting?",
+  "description" : "Score: 125 | Comments: 174 | By: hentrep",
+  "url" : "https://news.ycombinator.com/item?id=51149801",
+  "answers" : [ "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting." ]
+}, {
+  "title" : "Tell HN: Travis CI shutting down by July 2027",
+  "description" : "Score: 389 | Comments: 99 | By: smsm42",
+  "url" : "https://news.ycombinator.com/item?id=51150413",
+  "answers" : [ "I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:<p>Dear Customer,<p>First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions.<p>The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&#x2F;CD platform.<p>The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then." ]
+}, {
+  "title" : "Newer Claude seems more willing to implement user tracking",
+  "description" : "Link: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking | Score: 301 | Comments: 109 | By: ModelForge",
+  "url" : "https://news.ycombinator.com/item?id=51148557",
+  "answers" : [ ]
+}, {
+  "title" : "High-Throughput Diffuse Electron Projection Lithography (DEPL) [pdf]",
+  "description" : "Link: https://assets-eu.researchsquare.com/files/rs-9432451/v1_covered_6c6290f6-e629-43bc-b1df-d4662eb038d8.pdf | Score: 3 | Comments: 1 | By: peter_d_sherman",
+  "url" : "https://news.ycombinator.com/item?id=51157337",
+  "answers" : [ ]
+}, {
+  "title" : "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+  "description" : "Link: https://spacexsi.com/legal/terms-of-service | Score: 74 | Comments: 11 | By: cwal37",
+  "url" : "https://news.ycombinator.com/item?id=51152617",
+  "answers" : [ ]
+}, {
+  "title" : "Outperforming Rust's HashMap with 300 Lines of C",
+  "description" : "Link: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ | Score: 69 | Comments: 31 | By: fredric-cover",
+  "url" : "https://news.ycombinator.com/item?id=51153896",
+  "answers" : [ ]
+}, {
+  "title" : "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+  "description" : "Link: https://www.heliosinc.ai/engineer | Score: 1 | Comments: 0 | By: oabudayyeh",
+  "url" : "https://news.ycombinator.com/item?id=51152127",
+  "answers" : [ ]
+}, {
+  "title" : "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+  "description" : "Link: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace | Score: 87 | Comments: 11 | By: titusblair",
+  "url" : "https://news.ycombinator.com/item?id=51148809",
+  "answers" : [ ]
+}, {
+  "title" : "OpenAudible has been discontinued",
+  "description" : "Link: https://openaudible.org/ | Score: 76 | Comments: 35 | By: lousando",
+  "url" : "https://news.ycombinator.com/item?id=51154626",
+  "answers" : [ ]
+} ]
